@@ -3,34 +3,34 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0a1bfb839d345ddaad7889235b1fd364:d2f9008150aee905ef975a8fb4f4f196
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5ODUsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiMDg3MTFjYzU4Y2Y0YzM3MGU2YzU1ODVjNzc5OWZiMTc5ZWY4NTdjMiIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU4NX0._tgxaetDmJwMQP8IsZb8h-B19xdx9B8B_bzWyqRjtXk
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY1MDcxMzIsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiMDg3MTFjYzU4Y2Y0YzM3MGU2YzU1ODVjNzc5OWZiMTc5ZWY4NTdjMiIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjQyMDczMn0._IQ1C6cZ_jkJQZSYb07w5XPrWjl70br7emi39CXdwOk
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-213/stream.mpd?p=web
+https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-213/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="q7um7tlclage1wv4tlteh235t" tvg-name="Eurosport 2" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/q7um7tlclage1wv4tlteh235t_image-header_pEs_1661945507000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",Eurosport 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=45c3c134c6d5599ba8a573b17a0616cf:84de774bbb99ada9248a4018565f5ec6
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci0yMTQiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2MzEyNTg1LCJleHAiOjE3OTYzOTg5ODV9.DlFJ_AxJhwPPtHUpDTKsJxNsH-Bk2G0qmpjetgpHARE
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci0yMTQiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzM0LCJleHAiOjE3OTY1MDcxMzR9.mViwY8P6s9KLDdTFfMwpxEUi9jCJ8Fy3hP7X6YR9FS4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-214/stream.mpd?p=web
+https://dct-ac-live.cdn.indazn.com/dash/dazn-linear-214/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="jmo6cqyd4edr1dghmtp57houm" tvg-name="DAZN LALIGA" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/jmo6cqyd4edr1dghmtp57houm_image-header_pEs_1688456206000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",DAZN LALIGA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=06fa908ae7415d2ea65a0831d6563c82:08963b9c8f4fa2b9af00fb70df3f4940
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5ODYsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiZTk0YjljYmMzOTBjMjBmY2FmMGU5YjA0NjFlMzc2YmI4ZDQ0OTQ2MiIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU4Nn0.EPgVmq5r3VL94mcbm06Z_HakDHApOv5NRqlQIckxoOI
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY1MDcxMzUsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiZTk0YjljYmMzOTBjMjBmY2FmMGU5YjA0NjFlMzc2YmI4ZDQ0OTQ2MiIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjQyMDczNX0.BjH1J3ueRR_bQMpPY6AJXxI635WY-ILiL2YJ6OulxXo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-224/stream.mpd?p=web
+https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-224/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="11v3cgy1qdgwd1tjlp7kyoite0" tvg-name="DAZN F1®" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/11v3cgy1qdgwd1tjlp7kyoite0_image-header_pEs_1723117975000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",DAZN F1®
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fce1f34e713357ffb9d396baa6da055f:5c53b94141e21d590bdc33f04b611667
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5ODcsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiYzEwYjliZTk3NmRkZTliNDI3MDBmM2M5Y2U2N2Q1YTRjYWQ3YzdhYSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU4N30.s9y-uGJNo6plE_NMtdSVsz68AFT58Dj4reQyxhjA3_0
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY1MDcxMzcsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiYzEwYjliZTk3NmRkZTliNDI3MDBmM2M5Y2U2N2Q1YTRjYWQ3YzdhYSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjQyMDczN30.hIBzkZzfUeUrGfoeRhDGbLff9vxlfOfuHbB13bS3AuE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
 https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-201/stream.mpd?p=web
@@ -39,61 +39,151 @@ https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-201/stream.mpd?p=web
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=d28e887ba22a5967be03153fc1f08c26:158caef21a1749bb288a1de121073a07
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci0yMTgiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2MzEyNTg4LCJleHAiOjE3OTYzOTg5ODh9.MGMIlTLD9xTc593lc2CIf2ba1a-g-maIkmoUe2Q_PZs
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY1MDcxMzksImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiNjU1MTdkMjczMzAyNDM2NGRhNDljMzExOGE0MTQ5OThjMWE1MjZlMSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjQyMDczOX0.KpHlrUVXJ1y4sSHWAHXUzJGl9Esu1IlEPnwlKDncmHo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-ac-live.cdn.indazn.com/dash/dazn-linear-218/stream.mpd?p=web
+https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-218/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="9t76331jcxk018x3taqlngsx6" tvg-name="DAZN 2" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/9t76331jcxk018x3taqlngsx6_image-header_pEs_1723118632000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",DAZN 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=fd0b80af45bc5c468b8ef51a47caebff:bd4306b067a18182876ce630b7d8fd9f
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5OTAsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiYTgyMzljN2IwMmIzY2I1ODM2OTgyZDM1MTc0OGVkZGFhNzEzOGQ4OSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU5MH0.912O6tdZ0zradiIWSFp-xC0kGGlYJLzSUNH0w4w7oHM
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci0yMTkiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzQwLCJleHAiOjE3OTY1MDcxNDB9.TwsiaPvM1diKSdz-tzx2sx1y-WrUfPZo3_trT2VD97M
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-219/stream.mpd?p=web
+https://dct-ac-live.cdn.indazn.com/dash/dazn-linear-219/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="lt8rbplids01jye6xz360b8y" tvg-name="NFL Network: Live 24/7 Coverage" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/lt8rbplids01jye6xz360b8y_image-header_pEs_1711624423000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",NFL Network: Live 24/7 Coverage
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=dca0f21af8e2591abbe3081853030dde:68a68d6798aa18d8ef8efc03344fa1eb
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5OTEsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiZWFmYjU3ZmQzY2VkN2M5OTJiYjNlYWU4NTRmOGJkMjdkYWMyZjU4MSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU5MX0.yVx7ly9Q6ZeHajSTOz1vDAK-RWr04bM0pVWtcBADZGo
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY1MDcxNDEsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiZWFmYjU3ZmQzY2VkN2M5OTJiYjNlYWU4NTRmOGJkMjdkYWMyZjU4MSIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjQyMDc0MX0.E3OwEDK33jwad2NJK6pVcWxw6YClV5L6vezdPaUvvqo
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-205/stream.mpd?p=web
+https://dct-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-205/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="g9s2l8zol46v1410p3s5zll26" tvg-name="Red Bull TV" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/g9s2l8zol46v1410p3s5zll26_image-header_pEs_1723124640000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",Red Bull TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=f4afd5c45b8357a7bbfb2b5286dc3fb5:378e770ea180ccfec58a3e9d44fb5e13
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTYzOTg5OTIsImtpZCI6IjIwMjIxMTIzIiwicGF0aF9kIjoyLCJwYXRoIjoiOGQ3YTExNzk4M2U3MjlhOGY1YzY3ZDM0NTJjYWM5NTFmNjE4MWFmZiIsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJnZW8iOiJlcyIsInVhIjoiZDUwYmNjODNlNDI2MmZjYWEwOWVhODk2ZDFiZGQzNGYxNmVmODk4ZCIsImlhdCI6MTc5NjMxMjU5Mn0.GclquGfDmoPVvfW5Nt-f55l_sdwRvJfliX9eYjQGWno
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci0yMTciXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzQzLCJleHAiOjE3OTY1MDcxNDN9.eB9pXBh8gWmUrzfSkFBnoUEMVZHOmtyeUmxCNu6azN4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcs-fs-live-dazn-cdn.dazn.com/dash/dazn-linear-217/stream.mpd?p=web
+https://dct-ac-live.cdn.indazn.com/dash/dazn-linear-217/stream.mpd?p=web
 
 #EXTINF:-1 tvg-id="1rr9dhuzj2hx21u8dmtz6e7kx0" tvg-name="Unbeaten" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1rr9dhuzj2hx21u8dmtz6e7kx0_image-header_pEs_1666621216000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",Unbeaten
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ab47741930c476780515f9a00decb0a:7ab4b9ae5a48aa526e511a913b832769
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci01MjIiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2MzEyNTkyLCJleHAiOjE3OTYzOTg5OTJ9.cCebJpq19E-eToSdFxDmrlniLSkSgUQnKIA-APW5Qhg
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci01MjIiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzQ0LCJleHAiOjE3OTY1MDcxNDR9.2PezMor_hDwhyrizWKSHlWCKt0QC4yElvwIGY9Hb658
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
 https://dcj-ac-live.cdn.indazn.com/dash/dazn-linear-522/stream.mpd?p=web
 
-#EXTINF:-1 tvg-id="un4fltpkgz241h2g52anxikjq" tvg-name="Online Play-In: Semi-Finals & Final" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/un4fltpkgz241h2g52anxikjq_image-header_pEs_1794487353000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Online Play-In: Semi-Finals & Final
+#EXTINF:-1 tvg-id="bni23dfdi1mryyhkpzy2l56ot" tvg-name="Toulouse FC - PSG" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/bni23dfdi1mryyhkpzy2l56ot_image-header_pEs_1781768438000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Toulouse FC - PSG
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d5f59bfd2e8a5cbca65a9a33ca25bac8:96c61ba1dbe8ce383821589bf2492757
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvMXJhd2NhejYxN3JuczEzcHh4Z3Y5ZTI4dHoiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2MzEyNTkzLCJleHAiOjE3OTYzOTg5OTN9.uTSFKWw1bsxRei0RTR9ABI8tzoQtr0X4b1ZaBWRg0IM
+#KODIPROP:inputstream.adaptive.license_key=18ca165312d1551a83694e1fb7ee2af4:04f448182565b0294fa19b6a306fd349
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507145~proto%3Adash~geo%3AES~path%3A1_1_ecac37f394092b2762317e17fd4058b6742a1943facf8518283c5e6046c77467~id%3A4fbdca8ef6a1~wmver%3A3~wmidfmt%3Aascii~wmidtyp%3A1~wmidlen%3A512~wmopid%3A36~wmid%3A14929877-451f-52c6-b332-3f0e076f7752~wmsegdash%3A1152~wmseghls%3A1~tk3%3Ad3ca00a0f47ba37129524ea403eaa7ba7f075dc9afb627fce37e26cb854a0d31
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
-https://dcg-ac-live.cdn.indazn.com/1rawcaz617rns13pxxgv9e28tz/web/stream.mpd?channel=5078&outlet=dazn-spain&plang=en&p=web
+https://dcb-de-livedazn.daznedge.net/3p6zspav3zj415zafznho8gey/web/stream.mpd?channel=3929&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="312m5xld7xnqclc2oglxgf14u" tvg-name="Bologna - AS Roma" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/312m5xld7xnqclc2oglxgf14u_image-header_pEs_1775962922000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Bologna - AS Roma
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=54b6fd5276d4538eb3a24c500aeb2298:4c05bff931981f10f66de707fe0d2190
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507146~proto%3Adash~geo%3AES~path%3A1_1_d53d8a8d27b6620582593c775e2dea4ca7d7e011729ed6354c3e54c6edcd3e47~id%3A4fbdca8ef6a1~wmver%3A3~wmidfmt%3Aascii~wmidtyp%3A1~wmidlen%3A512~wmopid%3A36~wmid%3A14929877-451f-52c6-b332-3f0e076f7752~wmsegdash%3A1152~wmseghls%3A1~tk3%3Ac85727ea448d3923af8106370c5f00b3a66d4553a18039b7de2f5d4907103808
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dcb-de-livedazn.daznedge.net/pwbma2w476411px289b7vau8s/web/stream.mpd?channel=9946&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="1w30xf8a9adag1whvxh5icp98g" tvg-name="Azim vs. Valenzuela" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1w30xf8a9adag1whvxh5icp98g_image-header_pEs_1793616324000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Azim vs. Valenzuela
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9adb72ee8d25517aadc2c3fec4ac4f0:67bf22e094b1c753fc7fba5978435323
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507148~proto%3Adash~geo%3AES~path%3A1_1_d333d93fbd4e3e69dda16a2fd188b734f245656cebf8d210b851df97aac042e3~id%3A4fbdca8ef6a1~tk3%3Aa570c3f0ec456909742e339351328715008292f632662e049a847560f6b64499
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dcb-de-livedazn.daznedge.net/13ydjl7vbzhze1x2s8ez6exg8q/web/stream.mpd?channel=9543&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="1o99c8nu7a5sw1xp646oz05n9u" tvg-name="Germany vs. Peru" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1o99c8nu7a5sw1xp646oz05n9u_image-header_pEs_1795437960000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Germany vs. Peru
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a7df094f59a550192a628b35564f513:b2a7f56892215157321b3d63aad266f6
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvMXdybWVvbHY1am5heTFsNXVmcXZpcDVoamkiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzQ5LCJleHAiOjE3OTY1MDcxNDl9.XBXFAREg1xDLWGia_lAr90vGqn0eNbkrHOSzNFUim6o
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-ac-live.cdn.indazn.com/1wrmeolv5jnay1l5ufqvip5hji/web/stream.mpd?channel=9999&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="1o0ybmh1z7bh1aavbqsc7mnmk" tvg-name="Thunder Bay, Ontario - Day 4: Draw 15" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/1o0ybmh1z7bh1aavbqsc7mnmk_image-header_pEs_1795445146000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Thunder Bay, Ontario - Day 4: Draw 15
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8ab12682fdb355029e0fb277c5ea5c45:50e93cf87c32fe8035b861287cb3f4a1
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507151~proto%3Adash~geo%3AES~path%3A1_1_acce0d2956c5fdcbe04b2481f3644db874d0a9e8e03d7e03df15bafd74ec312b~id%3A4fbdca8ef6a1~tk3%3A4b1684310ce7c82ecc17afdcd541def775acaaa05162c76d75dbe1748241ffe1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-de-livedazn.daznedge.net/1npmfkgam2trf1ke3ft833efuh/web/stream.mpd?channel=7610&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="7718bzcuxinc51f7wjdomuaq" tvg-name="Day 2 | Elite 15 (Men, Doubles)" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/7718bzcuxinc51f7wjdomuaq_image-header_pEs_1794835446000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Day 2 | Elite 15 (Men, Doubles)
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=60212b78e8e55ea090ecffc0fa0ec351:c7d0c575331990a37cd5720bafef0d3d
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvNWZkdTZsejV6MDd3MWRkZTFhOHN4Z3hmbiJdLCJleGMiOltdLCJoZWFkZXJzIjpbXSwiY28iOnRydWUsImlwIjpmYWxzZSwiYXNuIjpmYWxzZSwic3NpZCI6IjRmYmRjYThlZjZhMSIsInByb3RvIjoiZGFzaCIsImludHNpZyI6IjByZHpJVTNyd1NUUkFQbWVWekFsWEljN2NWRFhDV2w2Z2JxeHR3ZF9LZFUiLCJpYXQiOjE3OTY0MjA3NTIsImV4cCI6MTc5NjUwNzE1Mn0.pLjngY_epq7QyBPty5e7Dd2a0pS1ewwbAOpUoe-N9l8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dcg-ac-live.cdn.indazn.com/5fdu6lz5z07w1dde1a8sxgxfn/web/stream.mpd?channel=5663&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="2wbaty39a3vq7d971xi2nt3ng" tvg-name="Caledonia Gladiators - Manchester Basketball" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/2wbaty39a3vq7d971xi2nt3ng_image-header_pEs_1788426302000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Caledonia Gladiators - Manchester Basketball
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8d06d6f6a8be5a8383ea1b59234fafc0:ce12558b4386de1b23c12e5ad6a23aaa
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507153~proto%3Adash~geo%3AES~path%3A1_1_3fb6ce888970f3be79a3810ca520f192a44f05ee60161e309ea67727a6166087~id%3A4fbdca8ef6a1~tk3%3A2561bc534923f9078099e39f2f2776101de453f601c4af254d5ff8b182b65b4c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-de-livedazn.daznedge.net/1atw16auwuni1exebp41llq2k/web/stream.mpd?channel=7025&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="5m51eadq4ohzjz7zcj2gw5rue" tvg-name="Leicester Riders - Sheffield Sharks" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/5m51eadq4ohzjz7zcj2gw5rue_image-header_pEs_1788423963000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Leicester Riders - Sheffield Sharks
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4e1c0322982352ff885a287a8481aaee:b5d0b004d8f779fe01e6474e17e803bc
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507155~proto%3Adash~geo%3AES~path%3A1_1_47a7cc9c84fdec6d99ba6b09b915eeb83cc5781104f583d4cb356f86e186fe33~id%3A4fbdca8ef6a1~tk3%3A5e000c2bb0485ff04dea586015afa09cc5ead788bcf7141b5a1bb225f0ba40b0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-de-livedazn.daznedge.net/as4i2fogptp51xuf8f0jo0pwn/web/stream.mpd?channel=7024&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="9q6hplsltqa8oe4enjsrim1v2" tvg-name="Fundación CB Canarias - Casademont Zaragoza" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/9q6hplsltqa8oe4enjsrim1v2_image-header_pEs_1794761109000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Fundación CB Canarias - Casademont Zaragoza
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=48f348f585435d8c8c651d0d1e760091:af67089b1e22e29af15e2f353bc72e68
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvcjVjdm1qemhyeWN3MWh0ZnFlYmt5a3psMCJdLCJleGMiOltdLCJoZWFkZXJzIjpbXSwiY28iOnRydWUsImlwIjpmYWxzZSwiYXNuIjpmYWxzZSwic3NpZCI6IjRmYmRjYThlZjZhMSIsInByb3RvIjoiZGFzaCIsImludHNpZyI6IjByZHpJVTNyd1NUUkFQbWVWekFsWEljN2NWRFhDV2w2Z2JxeHR3ZF9LZFUiLCJpYXQiOjE3OTY0MjA3NTYsImV4cCI6MTc5NjUwNzE1Nn0.kb1kmFAnvTx8FhW4krGUmds1HRyzOAq_AmXl0ArfLco
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dcg-ac-live.cdn.indazn.com/r5cvmjzhrycw1htfqebkykzl0/web/stream.mpd?channel=5066&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="p16flmc2quwu10loezlixle7v" tvg-name="Ischgl Trophy 2026 : Day 3" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/p16flmc2quwu10loezlixle7v_image-header_pEs_1796136820000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Ischgl Trophy 2026 : Day 3
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a3f5db187b4c5def9b4168a2464e553a:48895a8e8d4f843d4ddeda4ffcb23af7
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507160~proto%3Adash~geo%3AES~path%3A1_1_2e788fa2817fa0fa1a129b0734bbaed1460eed8654b86b006b3bc5635b987d7d~id%3A4fbdca8ef6a1~tk3%3A9b6b847c2b7aca12030d30c57b2c4f4d08d3b3a29809ccd3d68645574fac14fd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-de-livedazn.daznedge.net/omvj58nqahkh1ftcwwfs1cj49/web/stream.mpd?channel=7001&outlet=dazn-spain&plang=en&p=web
+
+#EXTINF:-1 tvg-id="e791beemln7z4nznou2zhpalf" tvg-name="Finals - Day 2 | Miami" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/e791beemln7z4nznou2zhpalf_image-header_pEs_1795455567000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Eventi",Finals - Day 2 | Miami
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8d4660fe562051d99c289b278a1b15c3:4bee81f65c780410974b562d4a5574aa
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=tend%3A1796507162~proto%3Adash~geo%3AES~path%3A1_1_d99019fb3c934e61942aada3242fdee2e0728d2e905c0cb9a577032bc2f89731~id%3A4fbdca8ef6a1~tk3%3Af581f20af1852a80d12a80f722c4efaafe89875053cb3f82f23bf1d137b48924
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
+#EXTVLCOPT:http-referrer=https://www.dazn.com/
+https://dca-de-livedazn.daznedge.net/xhb9q203w0s81ewnpt3ag6kq2/web/stream.mpd?channel=7404&outlet=dazn-spain&plang=en&p=web
 
 #EXTINF:-1 tvg-id="aurzvtjsade51st3z3qqw7mbg" tvg-name="FIBA TV" group-logo="https://m.media-amazon.com/images/G/01/digital/video/merch/subs/benefit-id/a-f/daznoriginalses/logos/channels-logo-white._CB578849766_.png" tvg-logo="https://image.discovery.indazn.com/eu/v3/eu/none/aurzvtjsade51st3z3qqw7mbg_image-header_pEs_1795101806000/fill/none/top/none/85/334/187/webp/image" group-title="DAZN Canali 🇮🇹",FIBA TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=8ab47741930c476780515f9a00decb0a:7ab4b9ae5a48aa526e511a913b832769
-#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci01ODkiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2MzEyNTk0LCJleHAiOjE3OTYzOTg5OTR9.szirxDxQ8DVAFs8ZbvaW92wyWzRqHc_VK9GPJpqbhbw
+#KODIPROP:inputstream.adaptive.stream_headers=dazn-token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6InV1aWRfMSJ9.eyJwYXRocyI6WyIvZGFzaC9kYXpuLWxpbmVhci01ODkiXSwiZXhjIjpbXSwiaGVhZGVycyI6W10sImNvIjp0cnVlLCJpcCI6ZmFsc2UsImFzbiI6ZmFsc2UsInNzaWQiOiI0ZmJkY2E4ZWY2YTEiLCJwcm90byI6ImRhc2giLCJpbnRzaWciOiIwcmR6SVUzcndTVFJBUG1lVnpBbFhJYzdjVkRYQ1dsNmdicXh0d2RfS2RVIiwiaWF0IjoxNzk2NDIwNzYzLCJleHAiOjE3OTY1MDcxNjN9.ulS9uXU18dZ9-ZpMQYNoVqA-ZsxpXhmJxsuA-3j1XBE
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://www.dazn.com/
 https://dcj-ac-live.cdn.indazn.com/dash/dazn-linear-589/stream.mpd?p=web
