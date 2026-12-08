@@ -3,175 +3,175 @@
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=c0612f15b2945512647a129419392967_1796787895_1796744710
+#EXTVLCOPT:http-header=x-tcdn-token=21d168cc1dceb6d87315cd3bc0b7268e_1796789481_1796746296
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src78e0.cdne.orangetv.orange.es/session/50ddf7e8-f31e-11f1-8589-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarlaligatm/dash_medium.mpd?token=c0612f15b2945512647a129419392967_1796787895_1796744710&cid=75850957&did=201639454
+http://mx7016-src78e0.cdne.orangetv.orange.es/session/021d0d34-f322-11f1-a521-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarlaligatm/dash_medium.mpd?token=21d168cc1dceb6d87315cd3bc0b7268e_1796789481_1796746296&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11227" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar LaLiga HDR" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MLIGA",Movistar LaLiga HDR
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=6f45cc931bf764a831fdf3ddc2237f7b_1796787899_1796744714
+#EXTVLCOPT:http-header=x-tcdn-token=634a99bd23243d27a4cdfd40db2bbaee_1796789485_1796746300
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src78e0.cdne.orangetv.orange.es/session/531678be-f31e-11f1-8589-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarlaligahdrtm/dash_medium.mpd?token=6f45cc931bf764a831fdf3ddc2237f7b_1796787899_1796744714&cid=75850957&did=201639454
+http://mx7016-src78e0.cdne.orangetv.orange.es/session/044c3436-f322-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_movistarlaligahdrtm/dash_medium.mpd?token=634a99bd23243d27a4cdfd40db2bbaee_1796789485_1796746300&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11229" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar LaLiga (B)" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MLIGA",Movistar LaLiga (B)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=8b72b0865064087b91c2c3240c82a888_1796787902_1796744717
+#EXTVLCOPT:http-header=x-tcdn-token=cb8e83b2c8acf0516b805351387c153c_1796789488_1796746303
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/553a65ce-f31e-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_daznmotogprestm/dash_medium.mpd?token=8b72b0865064087b91c2c3240c82a888_1796787902_1796744717&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/066c43f0-f322-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_daznmotogprestm/dash_medium.mpd?token=cb8e83b2c8acf0516b805351387c153c_1796789488_1796746303&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11026" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar LaLiga 2" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MLIGA",Movistar LaLiga 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=395b33190500832245c92ca86a1b3af7_1796787906_1796744721
+#EXTVLCOPT:http-header=x-tcdn-token=af54176fe421ab1a21e11e393e6065b3_1796789492_1796746307
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/5763ece4-f31e-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga2/dash_medium.mpd?token=395b33190500832245c92ca86a1b3af7_1796787906_1796744721&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/0885efc4-f322-11f1-a521-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga2/dash_medium.mpd?token=af54176fe421ab1a21e11e393e6065b3_1796789492_1796746307&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11228" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar LaLiga 2 HDR" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MLIGA",Movistar LaLiga 2 HDR
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=6c0527752b8016c969dc35cb173c803b_1796787910_1796744725
+#EXTVLCOPT:http-header=x-tcdn-token=11785ded77bab4d1941086c5fd5997ae_1796789495_1796746310
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src79e0.cdne.orangetv.orange.es/session/598a1af2-f31e-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga2hdrtm/dash_medium.mpd?token=6c0527752b8016c969dc35cb173c803b_1796787910_1796744725&cid=75850957&did=201639454
+http://mx7016-src79e0.cdne.orangetv.orange.es/session/0aac262e-f322-11f1-8589-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga2hdrtm/dash_medium.mpd?token=11785ded77bab4d1941086c5fd5997ae_1796789495_1796746310&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1057" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar LaLiga 3" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MLIGA",Movistar LaLiga 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=b4391b3b33bd0f5a106d85ea3f4fd74b_1796787914_1796744729
+#EXTVLCOPT:http-header=x-tcdn-token=ae2f9ea2e3d6a55a8fbd33fb6976701a_1796789499_1796746314
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/5be547c2-f31e-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga3/dash_medium.mpd?token=b4391b3b33bd0f5a106d85ea3f4fd74b_1796787914_1796744729&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/0cd50268-f322-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_movistarlaliga3/dash_medium.mpd?token=ae2f9ea2e3d6a55a8fbd33fb6976701a_1796789499_1796746314&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1023" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar Campeones" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MCAMPEONES",Movistar Campeones
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=a88c30031f274c8db546ad27fe40b6bd_1796787917_1796744732
+#EXTVLCOPT:http-header=x-tcdn-token=fc8bfc28f139ed885ce9b79b1e5989c0_1796789503_1796746318
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/5e068368-f31e-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeonestm/dash_medium.mpd?token=a88c30031f274c8db546ad27fe40b6bd_1796787917_1796744732&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/0eef6a2a-f322-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeonestm/dash_medium.mpd?token=fc8bfc28f139ed885ce9b79b1e5989c0_1796789503_1796746318&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1050" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar Campeones 2" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MCAMPEONES",Movistar Campeones 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=ef4592527fecae84b4435ba7961aa38f_1796787921_1796744736
+#EXTVLCOPT:http-header=x-tcdn-token=f0871930c3c0e8e79d8143749f6d3316_1796789506_1796746321
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/602dfa0e-f31e-11f1-ab28-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones2tm/dash_medium.mpd?token=ef4592527fecae84b4435ba7961aa38f_1796787921_1796744736&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/11019248-f322-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones2tm/dash_medium.mpd?token=f0871930c3c0e8e79d8143749f6d3316_1796789506_1796746321&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1051" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar Liga Campeones 3" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MCAMPEONES",Movistar Liga Campeones 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=b62a7b404df62a99d0952a14648ae53b_1796787924_1796744739
+#EXTVLCOPT:http-header=x-tcdn-token=bdedf98504b05cd4405ea65535d883c5_1796789510_1796746325
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src79e0.cdne.orangetv.orange.es/session/62581576-f31e-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones3tm/dash_medium.mpd?token=b62a7b404df62a99d0952a14648ae53b_1796787924_1796744739&cid=75850957&did=201639454
+http://mx7016-src79e0.cdne.orangetv.orange.es/session/13203d04-f322-11f1-8589-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones3tm/dash_medium.mpd?token=bdedf98504b05cd4405ea65535d883c5_1796789510_1796746325&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1052" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Movistar Liga Campeones 4" tvg-logo="https://www.movistarplus.es/recorte/m-NEONEGR/canal/MCAMPEONES",Movistar Liga Campeones 4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=a73a7266a903b76d967560f66e12fc56_1796787928_1796744743
+#EXTVLCOPT:http-header=x-tcdn-token=e21dc43ff9bb08fd5d4bc906b220a386_1796789513_1796746328
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/648900c6-f31e-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones4/dash_medium.mpd?token=a73a7266a903b76d967560f66e12fc56_1796787928_1796744743&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/1533262e-f322-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_movistarligadecampeones4/dash_medium.mpd?token=e21dc43ff9bb08fd5d4bc906b220a386_1796789513_1796746328&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11077" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="DAZN LaLiga" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_DAZN_1/contain/center/center/none/80/85/70/png/image?brand=dazn",DAZN LaLiga
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=dbdc5fe791d1b3737d82e2e7fea181c8_1796787932_1796744747
+#EXTVLCOPT:http-header=x-tcdn-token=0b7a2a4db9c3a5a01a2fcf0e05bb4fdb_1796789517_1796746332
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/66c0e796-f31e-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_daznlaligatm/dash_medium.mpd?token=dbdc5fe791d1b3737d82e2e7fea181c8_1796787932_1796744747&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/174834ae-f322-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_daznlaligatm/dash_medium.mpd?token=0b7a2a4db9c3a5a01a2fcf0e05bb4fdb_1796789517_1796746332&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11080" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="DAZN LaLiga 2" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_DAZN_2/contain/center/center/none/80/85/70/png/image?brand=dazn",DAZN LaLiga 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=3a47ece0ea900a737cbe3a8d4f8be04c_1796787935_1796744750
+#EXTVLCOPT:http-header=x-tcdn-token=95ae42433581c3610511e284e9d0cce1_1796789520_1796746335
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/68decc8c-f31e-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_daznlaliga2tm/dash_medium.mpd?token=3a47ece0ea900a737cbe3a8d4f8be04c_1796787935_1796744750&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/19656d56-f322-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_daznlaliga2tm/dash_medium.mpd?token=95ae42433581c3610511e284e9d0cce1_1796789520_1796746335&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11231" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="DAZN ACB 1" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_DAZN_1/contain/center/center/none/80/85/70/png/image?brand=dazn",DAZN ACB 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=fb5aeff7d9d71823752b88f90e6508d6_1796787939_1796744754
+#EXTVLCOPT:http-header=x-tcdn-token=db1c2bf6cac77cfa4f6e4bad39711089_1796789524_1796746339
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/6b1199f8-f31e-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=fb5aeff7d9d71823752b88f90e6508d6_1796787939_1796744754&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/1b8c26ce-f322-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_dazn-acb1-res-tm/dash_medium.mpd?token=db1c2bf6cac77cfa4f6e4bad39711089_1796789524_1796746339&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11232" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="DAZN ACB 2" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_DAZN_2/contain/center/center/none/80/85/70/png/image?brand=dazn",DAZN ACB 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=1b4ce42f20a9eeef59bdc081453aeece_1796787943_1796744758
+#EXTVLCOPT:http-header=x-tcdn-token=05fde2ce3e85a35f59787f0ea2323827_1796789527_1796746342
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/6d35f314-f31e-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=1b4ce42f20a9eeef59bdc081453aeece_1796787943_1796744758&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/1da23e76-f322-11f1-873d-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_dazn-acb2-res-tm/dash_medium.mpd?token=05fde2ce3e85a35f59787f0ea2323827_1796789527_1796746342&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11270" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="DAZN ACB 3" tvg-logo="https://image.discovery.indazn.com/eu/v3/linear-channel/none/Logo_LTV_DAZN_3/contain/center/center/none/80/85/70/png/image?brand=dazn",DAZN ACB 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=61e9a16fd7fa4679cb51c81fcaa8729f:92999f97ff4ee6ec52a60d490fb3f14c
-#EXTVLCOPT:http-header=x-tcdn-token=d18d0767f67ef22c327a4d96051d867a_1796787946_1796744761
+#EXTVLCOPT:http-header=x-tcdn-token=1cd5a2b17c38c7e03750aacdc8210653_1796789531_1796746346
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/6f6333ae-f31e-11f1-a521-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=d18d0767f67ef22c327a4d96051d867a_1796787946_1796744761&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/1fbd16fe-f322-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_dazn-acb3-res-tm/dash_medium.mpd?token=1cd5a2b17c38c7e03750aacdc8210653_1796789531_1796746346&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11035" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Eurosport 1" tvg-logo="http://schedulesdirect-api20141201-logos.s3.amazonaws.com/stationLogos/s79652_dark_360w_270h.png",Eurosport 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc1dd73a0a253410273e7c7745a26109:8e4c49701d5c5832c328c99d2282dda9
-#EXTVLCOPT:http-header=x-tcdn-token=34a3ead479c5446a997994ac65e7c4bc_1796787950_1796744765
+#EXTVLCOPT:http-header=x-tcdn-token=089b59233bde97b399bd09a0a940b1ca_1796789534_1796746349
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/71807f8e-f31e-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_eurosport1/dash_medium.mpd?token=34a3ead479c5446a997994ac65e7c4bc_1796787950_1796744765&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/21c9f836-f322-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_eurosport1/dash_medium.mpd?token=089b59233bde97b399bd09a0a940b1ca_1796789534_1796746349&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11059" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Eurosport 2" tvg-logo="http://schedulesdirect-api20141201-logos.s3.amazonaws.com/stationLogos/s79652_dark_360w_270h.png",Eurosport 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=bc1dd73a0a253410273e7c7745a26109:8e4c49701d5c5832c328c99d2282dda9
-#EXTVLCOPT:http-header=x-tcdn-token=a84963a5a3770920528a2403240a67d5_1796787953_1796744768
+#EXTVLCOPT:http-header=x-tcdn-token=e6c01c798313d352ae37d968357f822c_1796789538_1796746353
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/738d4334-f31e-11f1-ab28-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_eurosport2/dash_medium.mpd?token=a84963a5a3770920528a2403240a67d5_1796787953_1796744768&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/23e4560c-f322-11f1-ad44-20677cd29f5e$h1.0$orange/cd7guw/cmaf/r12_eurosport2/dash_medium.mpd?token=e6c01c798313d352ae37d968357f822c_1796789538_1796746353&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11083" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="LaLiga SmartBank" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20SmartBank.png",LaLiga SmartBank
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0224b135f2f9502afff9cb33551c0881:511705882bd08aca4e1a128a7d9ba813
-#EXTVLCOPT:http-header=x-tcdn-token=19f98c34b879dd3e45e4eded0c3a9688_1796787957_1796744772
+#EXTVLCOPT:http-header=x-tcdn-token=4971c7cd89c06fc5ba1420e60984408f_1796789541_1796746356
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/75ad730a-f31e-11f1-910e-9418827a1296$h1.0$orange/cd7guw/cmaf/r12_laligahypermotiontm/dash_medium.mpd?token=19f98c34b879dd3e45e4eded0c3a9688_1796787957_1796744772&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/2604a5f4-f322-11f1-8053-20677cd30e3e$h1.0$orange/cd7guw/cmaf/r12_laligahypermotiontm/dash_medium.mpd?token=4971c7cd89c06fc5ba1420e60984408f_1796789541_1796746356&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11084" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="LaLiga Hypermotion" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/LaLiga%20Hypermotion.png",LaLiga Hypermotion
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0224b135f2f9502afff9cb33551c0881:511705882bd08aca4e1a128a7d9ba813
-#EXTVLCOPT:http-header=x-tcdn-token=69cf68c8d14d6f49165f28229856063c_1796787961_1796744776
+#EXTVLCOPT:http-header=x-tcdn-token=0b4c82d9d1c61de1e6c22114fe858aae_1796789545_1796746360
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src79e0.cdne.orangetv.orange.es/session/77d9f194-f31e-11f1-bcc4-20677cd3fd86$h1.0$orange/cd7guw/cmaf/r12_laligahypermotion2/dash_medium.mpd?token=69cf68c8d14d6f49165f28229856063c_1796787961_1796744776&cid=75850957&did=201639454
+http://mx7016-src79e0.cdne.orangetv.orange.es/session/281b0e1e-f322-11f1-8589-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_laligahypermotion2/dash_medium.mpd?token=0b4c82d9d1c61de1e6c22114fe858aae_1796789545_1796746360&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11230" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Liga Primera RFEF" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Primera%20RFEF.png",Liga Primera RFEF
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=0224b135f2f9502afff9cb33551c0881:511705882bd08aca4e1a128a7d9ba813
-#EXTVLCOPT:http-header=x-tcdn-token=0354ed7ca59844b31a8937d767643d41_1796787964_1796744779
+#EXTVLCOPT:http-header=x-tcdn-token=ef758ca19ee528d0a8231cca91254405_1796789548_1796746363
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/7a1021f4-f31e-11f1-97f7-20677cd3fdca$h1.0$orange/cd7guw/cmaf/r12_laligaprimerarfef/dash_medium.mpd?token=0354ed7ca59844b31a8937d767643d41_1796787964_1796744779&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/2a308846-f322-11f1-8576-20677cd30eca$h1.0$orange/cd7guw/cmaf/r12_laligaprimerarfef/dash_medium.mpd?token=ef758ca19ee528d0a8231cca91254405_1796789548_1796746363&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="11031" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="GOL" tvg-logo="",GOL
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=8047cf228d2809e97ccfe75a9b35b76f_1796787968_1796744783
+#EXTVLCOPT:http-header=x-tcdn-token=2c561b4aa3dc5cb95c308f18399b357a_1796789552_1796746367
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src76e0.cdne.orangetv.orange.es/session/7c28001a-f31e-11f1-8c93-20677cd3e6ca$h1.0$orange/cd7guw/cmaf/r12_gol/dash_medium.mpd?token=8047cf228d2809e97ccfe75a9b35b76f_1796787968_1796744783&cid=75850957&did=201639454
+http://mx7016-src76e0.cdne.orangetv.orange.es/session/2c496a9e-f322-11f1-a521-9418827aabde$h1.0$orange/cd7guw/cmaf/r12_gol/dash_medium.mpd?token=2c561b4aa3dc5cb95c308f18399b357a_1796789552_1796746367&cid=75850957&did=201639454
 
 #EXTINF:-1 tvg-id="1063" group-logo="https://futbolenlatelevision.com/wp-content/uploads/2018/03/futbol.jpg" group-title="DEPORTES" tvg-name="Teledeporte" tvg-logo="",Teledeporte
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=850c1a430396ce4255f3902bf1f4e897:295b1db977f94dfbba012073901a019b
-#EXTVLCOPT:http-header=x-tcdn-token=006de58949ffdc2b9e612a54e2c1b22e_1796787971_1796744786
+#EXTVLCOPT:http-header=x-tcdn-token=b3d68bd3e9bd461b76fab952d9d26c25_1796789555_1796746370
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36
-http://mx7016-src77e0.cdne.orangetv.orange.es/session/7e3e5994-f31e-11f1-96e2-20677cd3fd86$h1.0$orange/cd7guw/cmaf/r11_tdphd/dash_medium.mpd?token=006de58949ffdc2b9e612a54e2c1b22e_1796787971_1796744786&cid=75850957&did=201639454
+http://mx7016-src77e0.cdne.orangetv.orange.es/session/2e607ca0-f322-11f1-bcc4-20677cd3fd86$h1.0$orange/cd7guw/cmaf/r11_tdphd/dash_medium.mpd?token=b3d68bd3e9bd461b76fab952d9d26c25_1796789555_1796746370&cid=75850957&did=201639454
 
