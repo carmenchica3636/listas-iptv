@@ -1,0 +1,988 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv.xml"
+
+########################################################################################################################################################################################################################
+################################################################ - MOVISTAR - ##########################################################################################################################################
+########################################################################################################################################################################################################################
+
+
+#EXTINF:-1 tvg-id="LA 1 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="LA 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TVE",La 1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4be54e4a71904793bcaf4bf2c53dd298:5ff297a2554b9d86ff2e1111bba6094c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tvela1-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="La 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="LA 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/LA2",La 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=07b5b190973f4ad386de8bbe2b803f8b:6bba087787d202a11b84205ad821bc5b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://la2-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Antena 3 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Antena 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/A3",Antena 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=73e23e659fe5487e934aac6835c2d815:4f514d5a1476e70a3a76f8f1cb84867a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://antena3-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Cuatro HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Cuatro" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/C4",Cuatro
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1a891e03dbe045ebba44d328f4107e81:bb1c2bdce5d0017156cd250802e338ff
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://cuatro-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Telecinco HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Telecinco" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/T5",Telecinco
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e3b503c53be54f249c5048b67b8e5ddb:2d113f3826b69c655d957d4f67041a6d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tele5-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="La Sexta HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="La Sexta" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/SEXTA",La Sexta
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad557ffba55b41df9969d1f9ea9d8e9f:90a322a51c3a75207d92a9f770e40580
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://lasexta-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Movistar Plus HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Movistar Plus+" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MPLUS",Movistar Plus+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3bb209e9657e4c11bff0521c3c695e45:172842aefc77fc769372593f6d1be85b
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mplus-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Vamos HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Vamos" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/VAMOSD",M+ Vamos
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a82138ce7e5495093c93f15c824a9f4:792659a361f3ff14af569e19696c7770
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://vamos-pry-movistarplus.emisiondof6.com/index.isml/Manifest?tcdn-bitrate-filter=mpluslive
+
+
+#EXTINF:-1 tvg-id="M+ Estrenos HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Estrenos" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MV1",M+ Estrenos
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cf8b9cb3b1164da5a38011955c6f4f4b:0e7653e428270f2d79b5deb452190fb0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://m1estrenos-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Hits HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Hits" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MHITS",M+ Hits
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bf47ba4602c24da2a751007bcf3a3e40:b319d13d9daf86124bcc3930a2f48dd1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://m1hits-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Originales HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Originales" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MORIG",M+ Originales
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ccf817c2fc1244f1a08ac50308a12cf8:6254685d086bac7df3da8e21b5fd0065
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://moriginales-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Terror" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TERROR" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/TERROR",M+ Terror
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a6bd0d53853a4c5196c03f8775dff4b9:811dbd2cc3393633a9fadde6291c38eb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1popup-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Documentales HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Documentales" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MDOC",M+ Documentales
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8f8a350a16e14feaa36a293ad8add573:0c63104708c84790d5a8e79ec89c0e0a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mdocumentales-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Romance" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="MROMA" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MROMA",M+ Romance
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7917e028cbc242489cbae06128e3a2b2:20477708ae0e54d35c465ce950de0386
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://02popup-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Clásicos HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Clásicos" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MCLAS",M+ Clásicos
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mclasicos-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Acción HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Acción" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CPACCI",M+ Acción
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://accion-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Comedia HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Comedia" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CPCOME",M+ Comedia
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://comedia-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Drama HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Drama" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CPCOLE",M+ Drama
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://drama-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Indie HD"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Indie" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MINDI",M+ Indie
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mindie-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Cine Español" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Cine Español" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DCESP",M+ Cine Español
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://espanol-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="HBO Max Avances" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Max Avances" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MAXAVA",HBO Max Avances
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01max-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="SkyShowtime" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="SkyShowtime 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/SKYSHO",SkyShowtime+1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01sky-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Canal FlixOlé 1" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="FLIXOLE 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/FLIX1",FlixOlé 1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=05eb17bdebc14f5aa30b48511addbbab:d19cf0cc83984e59f144945bc315dd43
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1flixole-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Canal FlixOlé 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="FLIXOLE 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/FLIX2",FlixOlé 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=57298bd45a964857942842f54b6172f3:c3649203dae7e1f4af2982c0a4e2e3e0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2flixole-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="TCM HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TCM" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TCM",TCM
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f489f66c54d44e9093bd19956941c99a:e046825bb8e858f00577c94c6ae70f95
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tcm-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="AXN Movies HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="AXN Movies" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/SET",AXN Movies
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bf42ab5864054f68ab4bb0fbbd9d5569:02406df248ec06d197f8ca0ea8342b06
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://moviesaxn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC Series" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC Series" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/BBDRA",BBC Series
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=67d8753c9f3d4842be41bc8f96ca0fa7:8d7d0a82be34f3fc1021fa126fefb8ed
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://seriesbbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC Top Gear" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC Top Gear" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BBGEA",BBC Top Gear
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b290ea3af2d843eab9c40afc1252653d:75b7857509c8d3b58017940c52ec2bb8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://topgearbbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Be Mad" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BE MAD" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BEMAD",Be Mad
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=af3862bae99b40f38e82bd9c2d6b2688:d8c0953f4e63416e1350390b68b7aa88
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://bemad-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="STAR Channel HD"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="STAR Channel" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/FOXGE",ST☆R Channel
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=14e643c146d246c7bdad28c76dfc65e7:e9c0669d38305c992b733fb1ead3e83d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01star-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="AXN HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="AXN" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/AXN",AXN
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f56601363273405ab886e7f97fa78796:37ab75207534544c65843bfe3be22bd3
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1axn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Warner TV HD group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Warner TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TNT",Warner TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0ed9a40847b44eee9d2d9a21a626d95d:c46c6afa94727ae1fea60b1c3f61a185
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tvwarner-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Comedy Central HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Comedy Central" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/PCM",Comedy Central
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=48d8864498be4e83b07e331b5fbc3248:40019bad600267beb70a9fd1fe23d09d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://comedycentral-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Calle 13 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Calle 13" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CL13",Calle 13
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8cb104e66d6344b3a8097fab1fa74a76:78a1b5f53ed94d11b62013e65708e438
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://calle13-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Cosmo HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="COSMO" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/COSMO",Cosmo
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e93f08ed8e80411385fcec570afa0ddf:993e3048cad2701032990788150f158c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://cosmo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="SciFi HD" group-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/SciFi.png" group-title="Movistar" tvg-name="SYFY" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/SCI-FI",SciFi
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed98d1ca9cf44d2eb4c2a9041866cea5:bb27edf4d7d8556984d6780f5fe4deac
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://syfy-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Veo 7" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Veo7" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/VEO7",Veo7
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=05c4ff5088794086b8b2a919cbe2ed13:107a5a7689618c6690ddddd05b1ec037
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://veo7-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="TRECE" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TRECE" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/13TV",Trece
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a54c8861318140ce9c5f25365f6b814a:5c3af5ab6088be1bf333a57028b2b7bc
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tdt13tv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Energy" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Energy" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ENERGY",Energy
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=79da49597ee049dababf9098d611a589:fcd080a2e4a07960b427691732d59d44
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://energy-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Factoría de Ficción" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Factoría de Ficción" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/FDFIC",Factoría de Ficción
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=eb4cb2bfa40948bc9fd80521c3405f27:e450c04d21a58f83b4a6c364a4e43d92
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://fdf-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Neox" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Neox" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NEOX",Neox
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=0455253708c44a28b7e189768b3b2e41:41a61ec35dbf91f36be00018c0e29c03
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://neox-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Atreseries" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Atreseries" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ATRESS",Atreseries
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=af7f25edb7474beaac3ddf8e97f2014e:602b044e2646d7e3017087a82378698e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://a3series-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Vamos 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Vamos 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/VAMOSD",M+ Vamos 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8941608e17764410bd4ab0c5ba93d7e6:136a55356d07cdf3ecd874c4afd4d367
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://m2vamo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Vamos 3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Vamos 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MELLAV",M+ Vamos 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=dfad1dcc676a4e61a7b635ab491f5b97:81fccea0d43f20267fd1c4e0609ba956
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://m3vamo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Primera Federación" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Primera Federacion" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MCOPA", Primera Federacion
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cfbcf5072f054cac92b97c899fd8a7e8:a71f06b44caf7f5dc30b8d2a279b7b32
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01coparey-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ LaLiga HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ LALIGA TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIGA",M+ LaLiga TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3fb03257f34c4c69bc78b3048ff12871:3e271876d788c9b6e197db3457a845c9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mlaliga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN LaLiga HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN LALIGA" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DAZNLI",DAZN LaLiga
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3edf0437b71e4230ab1b85ba54b30e8e:2d3b517199256facb6762f960168ab7a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01ligdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="LALIGA TV HYPERMOTION" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIGS",LaLiga TV Hipermotion
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3e3ff720d859449b84b3d5059681dd29:0efa0702d68c7bffbd44a2c50ba5e69f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://msegdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ LaLiga 2 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ LALIGA TV 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIG1",M+ LaLiga TV 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5ebeffe585b5413a8afe7d0aea8297c5:bf1430fd227252313f16e85cceafe7d0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN LaLiga 2 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN LALIGA 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DAZNL2",DAZN LaLiga 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=30f80831898b4e01ba0213d40739483c:0909b2deec3713a7645d3c355911f6f2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://02ligdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="LALIGA TV HYPERMOTION 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="LALIGA TV HYPERMOTION 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIGS2",LaLiga TV Hypermotion 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=cc816b27370740b7a20055c0ba8650a0:42a5d71eed1d937df1b326898e773624
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2segdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAPIO",M+ Liga de Campeones
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=816b1ba2301c4da0a77661b3e7243b06:43ec0b92347737d046d8f84ba68c7820
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mligacampeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 2 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP1",M+ Liga de Campeones 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ab07bda592dd4c4c86d4c5aaedaaed32:f9762f9a360de52deb4efa51ad0e2225
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://02campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP2",M+ Liga de Campeones 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6e715eaa90964af2b2735abfeb1372d5:1a00cadc546123072f2a505f88b16d70
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://03campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 4" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP3",M+ Liga de Campeones 4
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=84e9540b85ae4ebb9b4147b3a91105d8:0a272106490444e23d00e3f77d30aeb0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://04campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+
+#EXTINF:-1 tvg-id="M+ Deportes HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CPDEP",M+ Deportes
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3384d6b1f814435ebbfbb1de7debb73e:5a342a7380c567d2e37fce5237dc87ce
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mdeportes-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Deportes 2 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ARTHUR",M+ Deportes 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5c12d7a2a67848158780a9364ad9e167:99e0931bf2a8b3c94cb73ee111a95865
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Deportes 3 HD"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/USOP2",M+ Deportes 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=77eda2287bfe45a48f8b42d1e428368a:030c6011f3bb9a18d6459faeee0c1935
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://3multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Baloncesto"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ BALONCESTO" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MBALCT",M+ Baloncesto
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a76c791a61a4187938899a1613c2b4a:ddcb1d04602f9f606fc53b734284da4a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Baloncesto 2"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ BALONCESTO 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MBALC2",M+ Baloncesto 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b286659277ad4533be3288dfdfbe3c72:382696d43ada9ffbb734771505a37af6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Baloncesto 3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ BALONCESTO 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MBALC3",M+ Baloncesto 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a0bd458ccc844e5b9d6e042d108af186:2b8e1781bd218aef5b2f477bfc5849c6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://3mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Baloncesto 4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ BALONCESTO 4" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MBALC4",M+ Baloncesto 4
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ec22cb4fd408400b873b059c44850767:115c78641347516913a0bc7ba3c2b4f4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://4mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Baloncesto 5" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ BALONCESTO 5" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MBALC5",M+ Baloncesto 5
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=27cc9439873246a3a591cf9af56465f1:ea5425321b5d607a21da9f0ebdb14422
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://5mbasket-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Golf" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Golf" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/GOLF%2B",M+ Golf
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7a4d2824552d49cc87dd97cf73075f59:d69ab2527bb7ab21bc79d6ee724c0e0f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mgolf-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Golf 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Golf 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/GOLF2",M+ Golf 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=efd95c59c9c24742baaa0c75d34acc84:32da4f09073d3abc1a1c460b2ea1dccf
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2golf-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN F1 HD"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN F1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MVF1",DAZN F1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=55e0918f7bb34268803dd66839ee50c8:66325d2c5a48f35c1ff33f0fa12752e5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://formula1-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN MotoGP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="MOTO GP" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/DAZMOT",DAZN MotoGP
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=19ae8e20e6f54766941c431619483309:c5d14f5c22a735a81a10fc7a468b4310
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1motodazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN 1 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/M1SD",DAZN 1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=86bf3c8ec8aa4d45a3f1407647013fda:db5a9fec801e421f7d8cbf49be8d29eb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01dazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN 2 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/M2SD",DAZN 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=aeecd27e5c494b9a823897d4a2b348ed:8e930c0c9df63b135f5064337aba09e6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://02dazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+#EXTINF:-1 tvg-id="DAZN 3 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DAZN3",DAZN 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7524150b70e746a1977e3ed30a7972e3:0e8b2772faf3a9650ad5ee7605a278a0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://dazn3-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN 4 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN 4" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DAZN4",DAZN 4
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9493bea060764400b35273c4187125a8:408d9109da44481170f75399896b51bb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://dazn4-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN Baloncesto" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN BALONCESTO" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/DAZBA",DAZN Baloncesto
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d240c4cd94044257b090364481157292:0481a29915df7921052d4b5c722c9ed5
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN BALONCESTO 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/DAZB2",DAZN Baloncesto 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ac68c0fba82a405a9f44366edc177308:4894586435706d392d4011025dd15f93
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://2basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DAZN Baloncesto 3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DAZN BALONCESTO 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/DAZB3",DAZN Baloncesto 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=8e0a23c2181e4648ade4589c11253a21:ac941f7c6616e9ecba7e990fe0a41ae8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://3basketdazn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Eurosport 1 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Eurosport 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ESP",Eurosport 1
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=91291dd7d563413aa380552802770b7e:e5b509974a5aa2a33c3ad14e53813b99
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://eurosport1-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Eurosport 2"  group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Eurosport 2" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ESP2",Eurosport 2
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=fcf660821e864e9e905c8b4614c7107e:8524316c36828c84415eaa58d6d29c8f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://eurosport2-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Replay" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Replay" tvg-logo="tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Replay.png",Replay
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c636d155421d4e79931e0da7d4a7d0de:34cb02bab5c771090e39de7aceebe8ad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://goltv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Teledeporte" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Teledeporte" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TDEP",Teledeporte
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b7a58c5f387d458a9e2c90c591674b9d:3b934f86beb4ea1602b0d58f7c9360c8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://teledeporte-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Real Madrid TV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Real Madrid TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/REALM",Real Madrid TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=35cf2571f986402a8f23ff56e0f9f5d1:29a2e6e127d4467703e143f24972dbdd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://realmadrid-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Caza y Pesca HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Caza y Pesca" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CAZPES",Caza y Pesca
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4911c18936414098aa825eb30c00bfa4:bd8b93ed35b2a341e03e147bd60c4490
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://cazaypesca-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="National Geographic HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="National Geographic" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NATGEO",National Geographic
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b874fde4820a48f58205445f9d171fbc:229709095b63465b793f2bb50fac273f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://geonat-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Nat Geo Wild HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Nat Geo Wild" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NATGW",Nat Geo Wild
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=62608d91ce0645bfb8c450d13c7824d6:d7f3ce142447d6e9623bd4398282c708
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://wildnatgeo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC History" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC History" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BBHIS",BBC History
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f1a9928e38843269d182948cf197a54:21589d3012c5de6b1330c8c9923b89f1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://historybbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Discovery" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Discovery" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DCR",Discovery
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4ddafdbc30274bd9ac5d15e2c63ba94d:189debb464aca5f9d062da06ee1b225e
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://discovery-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC Earth" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC Earth" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/BBCEAR",BBC Earth
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=4f58ef3b61a4490187c72f5eed011dad:eb47291234d40f0bf260f3028633bb85
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://earthbbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DMAX" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DMAX" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DCRMAX",DMAX
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ca4fb5a3ebfc4e218eb39f0149659b73:5e2167987bacb05d1251fa57dd17cf73
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://dmax-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC Food" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC Food" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BBFOO", BBC Food
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3108da13b469499796591e4641a254c1:dfe34a47a7d12606071d11d43938994d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://foodbbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Lifestyle" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC Lifestyle" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/BBCLIF", BBC Lifestyle
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7b6954bf542a4ad488f3fe1ec7067401:8fdcc896eb91fcc7ea742a0a1c140dea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://lifebbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="DKISS" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="DKISS" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DKISS", DKISS
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9b0799a2bd464082a5ab7babc5e9c5e3:df070228538ef20a38361bee7ce9470d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://dkiss-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Divinity" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Divinity" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DIVINI", Divinity
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d8cbf02668b84243b465317292fbb5e8:a09aec68a662baf75c3e8e4a0882f247
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://divinity-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Nova" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Nova" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NOVA",Nova
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f72b035afa24488ea893d88b06949891:0a9aede9591062047f782a812f56086d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://nova-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Mega" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Mega" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MEGA",Mega
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6205dd0baee2494cb104024e756ca050:154a0657c8ae87db5098ffa015bcd65a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://mega-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Ten" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Ten" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TEN",Ten
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=105397e06af24b87a641cb0799d7eefe:a6cd950311f8f0a1be532df4d7bc2df4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tvten-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Baby TV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Baby TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BABY",Baby TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=128c3452f96a450e95aa9d894ae36dc4:1b3799cc42c6262963a6daea52caed02
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://babytv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Disney Channel" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Disney Junior" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Disney%20Channel.png"Disney Channel
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d0442d9f6d2c433cb4921f939aa4a93a:bf8ddbd71f2a788cc5dbcd4eae3458ad
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://jrdisney-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Nick JR" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="NICK JR" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NICKJR",NICK JR
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3119ff0775564c7db630c0e1231ca5a4:bd490c749918a5da9e88329ac086c3ca
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://jrnick-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Nickelodeon HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Nickelodeon" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NICK", Nickelodeon
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e9f60b2f92f84c6baba166e3cc494cad:d9bb789bf174db465e831fc870673e4f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://nickelodeon-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Dreamworks HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Dreamworks" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/DWSP",Dreamworks
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d200a85794f74694bfc5f6804bb4413d:53688e0c047b6e549c76ba4bc9f6944f
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://dreamworks-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Boing" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Boing" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BOING",Boing
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e8caaf8f8e9a4d9f801a3e967352e120:b2318ee4fd766f281077a3dd7bf3a3d6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://boing-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Clan" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Clan TVE" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CLANTV",Clan  
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=00630ba807184afc86a58b98c945b321:86ee485674b7c5ec5923dea91ab6e44d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://clan-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="MTV España" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="MTV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/MTV",MTV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2f879ba5d3e44495a78ed278d2a008d9:3969d49b0d30e4b6b025f8630e56ceeb
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://espanamtv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Mezzo" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Mezzo" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MEZZO",Mezzo
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=2b43a224e643430ea78ed083c29f707f:2608984c803c643f52f4988d5113ba65
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://sdmezzo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Mezzo Live HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Mezzo Live" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MEZZLI",Mezzo Live
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://livehdmezzo-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Classica HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Classica" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CLASSD",Classica
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://clasica-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="24 Horas" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="24 Horas" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/24H",24 Horas
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=c9d94edf09184f30bf14c17bc65d5eda:7a03a2cd4c931708fb30c7dce294eba0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://24horas-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="BBC World News Europe HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="BBC NEWS" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BBC",BBC News
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=429592c5f5804827a0ecfe9eb4c53c0e:21a6c05a4949dc394129c48817703144
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://worldbbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="CNN International Europe" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="CNN Int" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CNN",CNN Int
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=6b5c5c6a36284879829c11df69df15b9:051a108c8506003366844d59727f409d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://intcnn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Euronews" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Euronews" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ENW",Euronews
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b337a6d9fb5144a08f65d31044071d40:3a5b35aa4bebc942c7cfc245cf2fffea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://1euronews-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1  tvg-id="Al Jazeera English HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Al Jazeera English" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ALJAZE",Al Jazeera English
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=bed71b121b9d4c99bef951c5329c6296:2a8207776ab82859ec2f3c0c5e5c1772
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://aljazeera-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="France 24 (en Francais)" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="FRANCE24 (FR)" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/FRANCE",France 24
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=64b2723e2e7e48d9a1c781ab9950727f:6f91569b02681853e7e0034f6e66e6f0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://24france-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id=" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="1+1 Internacional" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/INTEUA",1+1 Internacional
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=21e5c04a6ef54d15a918c5b46045d7cd:47d345373346ca87024df907f34edc07
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://11int-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="CNBC Europe HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="CNBC" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NBC",CNBC Europe
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=df3330ce387c48198addfa7c8d295ba0:ea406f644af12da34482c6da325a249c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://01cnbc-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="TV5 Monde Europe HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TV5MONDE" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TV5",TV5 Monde Europe
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e526bc44f0de400dbc9f73afcb19db73:005c1f6e424e12a886e133329fbbeb91
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tv5monde-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Bloomberg TV Europe" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Bloomberg" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/BL",Bloomberg
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5559afbd2787423f95e44fd221d784ae:a23a4192b7917e1b73d94d1ea4f4357d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tvbloomberg-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="El Toro TV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="El Toro TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/INTECO",El Toro TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e302012298f841f18fd52770a25cdde5:5fc3830381ccb794aa0dc3c6b57b2323
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://eltorotv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Negocios TV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Negocios TV" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/NEGOTV",Negocios TV
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=9140938fc3dc44a191ed9a1c430e7e1c:d403ad22218505d81704be5f0acddc3a
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://negociostv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="CGTN Español" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="CGTN Español" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CCTV-E",CGTN Español
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b8e84d93aa074df0933a67b3dc33a4dd:0139fd898eec8467219358fd42125fe7
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://cgtn-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="UCL group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ UCL" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/UCL",UCL
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=796e33977f8b49be9555a96c100a95f2:609c0f2a5b76bb84631a94e7380d28d0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tvucl-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Canal RED" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="RED CANAL" tvg-logo="https://estatico.emisiondof6.com/recorte/m-DP/wpepg/RED",Canal RED
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d81f52650fe9490aadda1ca3ff42e23e:c82f1d255bb9d5a99f38b5a2ea6957ea
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://redcanal-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Canal Sur Andalucía" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Canal Sur Andalucía" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ANTV",Canal Sur Andalucía
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=00b7df46c27749118392f5ba71e93863:9ea64b55166233809ef08da0413b9811
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://csur-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="TVG Europa HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TVG TVG Europa" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TVG",TVG Europa
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1cacf58be1bd48859c443bead4693985:7d3a753587bebd50bf8eaf6821a0ebd9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://galicia-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Canal Extremadura SAT" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Canal Extremadura Sat" https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Canal%20Extremadura%20SAT.png",Canal Extremadura Sat
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=1abf0080feda4b3493caba97b6a8d3bc:3cdd2e7a0435dd765ec336e42bbf7708
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://extremadura-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="TV3CAT Catalunya" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="TV3 Cat" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TVC",TV3 Cat
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5d0ba7b482c5486f9b26d3fdaf0b4223:a20fa4d116d1d9ddcf339d26436e8b4c
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://tv3cat-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Aragón TV Internacional" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Aragón TV Int" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ARAGON",Aragón TV Int
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=69d5de396b6849f2ae6bb0700c4ce304:19e25830b81145f7c4fdf7e3c08b7fe9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://aragon-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="Telemadrid Internacional" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="Telemadrid Int." tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/TELMIN",Telemadrid Int.
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=7179d304a66745ea8edfb20f45eff895:b7241d2482283593820c6c9ee49402b2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://inttelemadrid-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="etb1ON" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="ETB 1" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/ETB1",etb1ON
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=b9fb5f4e4cb64c2da4e9cc56f90025af:00bc10f5f742af3ae4ec31c3ad106649
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://etb1onsat-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ LaLiga 3 HD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ LALIGA TV 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIG2",M+ LaLiga TV 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=d608c2aae9924372b1c05de63eed9a06:67fc4b46fd0f4c52d45e2517ea7ab5e9
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://3liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ LaLiga 4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ LALIGA TV 4" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIG3",M+ LaLiga TV 4
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=44fc171647864516bfb252339d96cbb1:672b22384c42e9714e60471062e60115
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://4liga-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="LaLiga TV Hypermotion 3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="LALIGA TV HYPERMOTION 3" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MLIGS3",LaLiga Hypermotion TV 3
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea0f1826a04c4a6dba711d53003df9f9:031b15c3db41bee1672c27a3c55a1c42
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://3segdiv-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 5" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 5" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP4",M+ Liga de Campeones 5
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=3eb5b88a1a1947378a4b88a78a2793a4:5ce1809dca51385b84e6f0b3f2533710
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://05campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 6" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 6" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP5",M+ Liga de Campeones 6
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=59a6a61cca4a4b32a63fd7443da430a9:9dffe9da00a62cd525f6302828797879
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://06campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 7" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 7" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP6",M+ Liga de Campeones 7
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=e997b07d989c4c988997e4c0a8fa0903:d88d0d61e6b94e00f7321571949965ee
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://07campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 8" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 8" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP7",M+ Liga de Campeones 8
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=64f3e643e9414d9c9c0fafc52f903ffa:120ba1a51cf824fcd360c69b584c70e2
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://08campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 9" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 9" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP8",M+ Liga de Campeones 9
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=97705b80a5734a72a1190411b09331f5:5dfbc981c2eac909904f702520bda782
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://09campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 10" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 10" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP9",M+ Liga de Campeones 10
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=02381492b03f4778be9505770ecd4227:da419d92b8c547835d5e76aeb519c3bd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://10campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 11" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 11" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP10",M+ Liga de Campeones 11
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=a3a03eed005a4a58b77d0999c58dbdae:a7229bf563eb6147e7f6e47db9cf5187
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://11campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 12" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 12" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP11",M+ Liga de Campeones 12
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=ea4175c547eb46d3a9cc7a621e0c23f5:3faad868d775cfee3037d16828241c81
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://12campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Liga de Campeones 13" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Liga de Campeones 13" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/CHAP12",M+ Liga de Campeones 13
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=5a2ca865ce9f4ac997dd3a16ce49fb07:91ba9cef7cd8f78cbb9c6262c347ec33
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://13campeones-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Deportes 4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes 4" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/USOP3",M+ Deportes 4
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=454d01289d5a4161acd30023eb7f241d:10609cfb83c5121bb9164adab5b38eb0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://4multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Deportes 5" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes 5" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/USOP11",M+ Deportes 5
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=f7c727415b7a46dab1c3c16fa76a59ab:97b0171e3ac4b492dc5def57f8e8f521
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://5multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+#EXTINF:-1 tvg-id="M+ Deportes 6" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar" tvg-name="M+ Deportes 6" tvg-logo="https://estatico.emisiondof6.com/recorte/m-NEONEGR/wpmarcaficha/MULTI8",M+ Deportes 6
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+#KODIPROP:inputstream.adaptive.license_key=49c2d5b4bfa944ef8671734253c40391:f533c8e5170c30ba32e7a1c8be62857d
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36 Edg/142.0.0.0
+http://6multidep-pry-movistarplus.emisiondof6.com/index.isml/Manifest
+
+
+
+
+
