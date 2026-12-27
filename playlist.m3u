@@ -1,0 +1,234 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv_sincolor.xml.gz" x-tvg-url="https://raw.githubusercontent.com/davidmuma/EPG_dobleM/master/guiatv_sincolor.xml.gz" tvg-logo="http://192.168.2.89:8898/dazn.png"
+# DAZN HLS — ClearKey verificadas · ES/DE/IT · EPG davidmuma + logos
+# 2026-12-21T21:30:57+0100
+#EXTINF:-1 tvg-id="linear-201" tvg-name="DAZN F1®" tvg-logo="http://192.168.2.89:8898/201.png" tvg-chno="1" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 DAZN F1®
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"4c1a70424c7556efaba78b7ad264660e":"e00ea9b6a4a59b0bb4b9b7ab0c6abc21"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-201/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-205" tvg-name="NFL Network" tvg-logo="http://192.168.2.89:8898/205.png" tvg-chno="2" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 NFL Network
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"c86cbea9c9655653b55028cef2eb8e55":"3d2f02efa163b5c12aa1c8e763080a19"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-205/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-213" tvg-name="Eurosport 1" tvg-logo="http://192.168.2.89:8898/213.png" tvg-chno="3" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 Eurosport 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"dc4acc96a93851e88aa2a4ffd45b43e3":"f075d98499594bbc72b675eecf6833b7"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-213/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-214" tvg-name="Eurosport 2" tvg-logo="http://192.168.2.89:8898/214.png" tvg-chno="4" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"648489cd4281595c96661722ff52ed14":"af3e959fb30d54b15071a26f2cd2ced6"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-214/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-217" tvg-name="Red Bull TV" tvg-logo="http://192.168.2.89:8898/217.png" tvg-chno="5" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 Red Bull TV
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"a8e33fa7753251d397ac12d5ba9de8c8":"5e1d0d90464708542c08d148cc3a71af"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-217/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-218" tvg-name="DAZN 1" tvg-logo="http://192.168.2.89:8898/218.png" tvg-chno="6" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 DAZN 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"21de91e5e5f855808261341a01571205":"69d596814975634deff793f341734e73"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-218/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-219" tvg-name="DAZN 2" tvg-logo="http://192.168.2.89:8898/219.png" tvg-chno="7" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 DAZN 2
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"3994926ed44855b0900a79e9aaa40ed0":"8c805492f4c312698d1adb2c0f33c5d5"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-219/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-221" tvg-name="LALIGA TV HYPERMOTION" tvg-logo="http://192.168.2.89:8898/221.png" tvg-chno="8" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 LALIGA TV HYPERMOTION
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"96bddddd188d574ea7c996a7b6ed84ea":"d4a77b61d1eafcaa21ee0cdb316d8e19"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-221/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-224" tvg-name="DAZN LALIGA" tvg-logo="http://192.168.2.89:8898/224.png" tvg-chno="9" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇪🇸 DAZN LALIGA
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"80f0d12d5a0c5173a72cc1fd22975ed8":"a15511427a42b05be8e8a3122cdb3614"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-224/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-202-de" tvg-name="DAZN 1" tvg-logo="http://192.168.2.89:8898/202.png" tvg-chno="10" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 DAZN 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"1459e4b1d3d15efd863262264f6f0f62":"c739306ab9495acfb903a6dc951c571c"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-202/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-203-de" tvg-name="DAZN 2" tvg-logo="http://192.168.2.89:8898/203.png" tvg-chno="11" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 DAZN 2
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"353f1e0940cc5ccd94f4d7b6e35b8466":"1448713d1c45b2aeecbe49050e6c4b36"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-203/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-204-de" tvg-name="SPORTDIGITAL FUSSBALL" tvg-logo="http://192.168.2.89:8898/204.png" tvg-chno="12" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 SPORTDIGITAL FUSSBALL
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"f031a671c15c5798afa670c528409fec":"95d459bcfe832a497f21cfe60b021690"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-204/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-205-de" tvg-name="NFL Network" tvg-logo="http://192.168.2.89:8898/205.png" tvg-chno="13" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 NFL Network
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"c86cbea9c9655653b55028cef2eb8e55":"3d2f02efa163b5c12aa1c8e763080a19"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-205/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-208-de" tvg-name="MLB Network" tvg-logo="http://192.168.2.89:8898/208.png" tvg-chno="14" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 MLB Network
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"b6f5c1a7772c5a9290870cf047ebb00f":"22783d07e8048ff95bae610ca65b2f42"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-208/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-209-de" tvg-name="Eurosport 1" tvg-logo="http://192.168.2.89:8898/209.png" tvg-chno="15" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 Eurosport 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"adc7d426013552f8b7f8d6bde7bb3583":"f944538f429fcd95812bec6354c419f7"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-209/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-210-de" tvg-name="Eurosport 2" tvg-logo="http://192.168.2.89:8898/210.png" tvg-chno="16" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"c9486953a5d253638e7bc6e77b8e08c5":"dfb4c99116f748f15966ee95dc86d89c"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-210/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-217-de" tvg-name="Red Bull TV" tvg-logo="http://192.168.2.89:8898/217.png" tvg-chno="17" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇩🇪 Red Bull TV
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"a8e33fa7753251d397ac12d5ba9de8c8":"5e1d0d90464708542c08d148cc3a71af"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-217/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-205-it" tvg-name="NFL Network" tvg-logo="http://192.168.2.89:8898/205.png" tvg-chno="18" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 NFL Network
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"c86cbea9c9655653b55028cef2eb8e55":"3d2f02efa163b5c12aa1c8e763080a19"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-205/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-206-it" tvg-name="DAZN 1" tvg-logo="http://192.168.2.89:8898/206.png" tvg-chno="19" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 DAZN 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"f2ecd3c6a2c2546187fbb3c09cd1fc7b":"1d6a813b472134216c62188432a9375d"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-206/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-207-it" tvg-name="Milan TV" tvg-logo="http://192.168.2.89:8898/207.png" tvg-chno="20" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Milan TV
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"15adbc1d32ac52be803a7ba578bfbb56":"9765577e649ea1c812369ef028b2c0fe"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-207/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-211-it" tvg-name="Eurosport 1" tvg-logo="http://192.168.2.89:8898/211.png" tvg-chno="21" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 1
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"33178bef67a259c6ab7ec02558c1d772":"914a93943b3247d44868c3ce9899d3c3"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-211/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-212-it" tvg-name="Eurosport 2" tvg-logo="http://192.168.2.89:8898/212.png" tvg-chno="22" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 2
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"756626e3d0a15188af70db4e3a01f65b":"6fc3c5bb4612b12b5a4a8794e35d44a6"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-212/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-231-it" tvg-name="Eurosport 3" tvg-logo="http://192.168.2.89:8898/231.png" tvg-chno="28" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 3
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"2300773fd92c5cedb47528a0cfe245a4":"1d162a85b12835c18f8cc275383b5932"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-231/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-232-it" tvg-name="Eurosport 4" tvg-logo="http://192.168.2.89:8898/232.png" tvg-chno="29" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 4
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"657926dd74da5502bc278ba2ed34d00f":"cee04414862c46e99a9f7b894e15a459"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-232/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-233-it" tvg-name="Eurosport 5" tvg-logo="http://192.168.2.89:8898/233.png" tvg-chno="30" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 5
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"e0c2c57808b25f51aa12a5b1836478b4":"0e7f2bd38ce809a794c46b8de4c24d2c"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-233/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-239-it" tvg-name="Eurosport 6" tvg-logo="http://192.168.2.89:8898/239.png" tvg-chno="31" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Eurosport 6
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"dcf6e5c83c3f5d8997f499f67d40d88b":"201874ea240d400170d497708415b956"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-239/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-215-it" tvg-name="Inter TV" tvg-logo="http://192.168.2.89:8898/215.png" tvg-chno="23" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Inter TV
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"c80d99b971be5c78ad9b91fef68ff540":"c0a7a6cb037c0bd343d4ad2557879008"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-215/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-216-it" tvg-name="Real Time" tvg-logo="http://192.168.2.89:8898/216.png" tvg-chno="24" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Real Time
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"d8ea7ee05fe255dcac3e542770c3a671":"ed06212fdea1eeeda07c288419c220cb"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-216/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-217-it" tvg-name="Red Bull TV" tvg-logo="http://192.168.2.89:8898/217.png" tvg-chno="25" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Red Bull TV
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"a8e33fa7753251d397ac12d5ba9de8c8":"5e1d0d90464708542c08d148cc3a71af"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-217/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-223-it" tvg-name="Radio TV Serie A" tvg-logo="http://192.168.2.89:8898/223.png" tvg-chno="26" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Radio TV Serie A
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"0e2c3ade221d53b6b7585349d94590f9":"c6203e50b4bb27b5e825b92a2f03fb9f"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-223/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-225-it" tvg-name="Discovery" tvg-logo="http://192.168.2.89:8898/225.png" tvg-chno="27" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 Discovery
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"3b91c292725d58ceb5b723c015d83bcd":"a602ddb02307971e2da80a49584d199e"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-225/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-241-it" tvg-name="NOVE" tvg-logo="http://192.168.2.89:8898/241.png" tvg-chno="28" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 NOVE
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"d34b4217a4b45fe299459fa91ebffe29":"a15d0de0c80e5dce3875977658339157"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-241/stream.m3u8?p=web
+
+#EXTINF:-1 tvg-id="linear-242-it" tvg-name="DMAX" tvg-logo="http://192.168.2.89:8898/242.png" tvg-chno="29" group-title="DAZN" group-logo="http://192.168.2.89:8898/dazn.png",🇮🇹 DMAX
+#KODIPROP:inputstream.adaptive.manifest_type=m3u8
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key={"bd3f5dcc18b65277b233347729a0648e":"f924d82ca80edc7438f1ebd5735703f5"}
+#EXTVLCOPT:http-user-agent=AppleCoreMedia/1.0.0.20L563 (Apple TV; U; CPU OS 16_5 like Mac OS X; en_us)
+https://dcs-ac-live.cdn.indazn.com/hls/dazn-linear-242/stream.m3u8?p=web
+
