@@ -12,7 +12,7 @@ https://tvela1-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="LA2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="LA 2" tvg-logo="",LA 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"L8YtHkp1SsyOiN_KGAnDmA","k":"wAgX-itS_MfpnfDnnYO-Dw"},{"kty":"oct","kid":"IxIwgcc6QyijIDzwiAgemg","k":"uNetzoGgOqrP_tiVWinWhA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"IxIwgcc6QyijIDzwiAgemg","k":"uNetzoGgOqrP_tiVWinWhA"},{"kty":"oct","kid":"L8YtHkp1SsyOiN_KGAnDmA","k":"wAgX-itS_MfpnfDnnYO-Dw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -22,7 +22,7 @@ https://la2-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="A3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Antena 3" tvg-logo="",Antena 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"b-jgAfFLQ9CxvW6BEO6UkA","k":"ckbF07ruE-JWEob3cKRAUg"},{"kty":"oct","kid":"AnKmsrFcSD-4sL296O2XBw","k":"FTTo050WRyMpg9m9yOn2Bg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AnKmsrFcSD-4sL296O2XBw","k":"FTTo050WRyMpg9m9yOn2Bg"},{"kty":"oct","kid":"b-jgAfFLQ9CxvW6BEO6UkA","k":"ckbF07ruE-JWEob3cKRAUg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -42,7 +42,7 @@ https://cuatro-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="T5" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Telecinco" tvg-logo="",Telecinco
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"U1_CxxjNRjiAB7hK2EQY3A","k":"16kcqGVvvM_CWhG1fEQoag"},{"kty":"oct","kid":"y7Q3C-ktRLiJjzW-ggj9lw","k":"h5UV0Zn0KHsrLRjjfdKH_Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"y7Q3C-ktRLiJjzW-ggj9lw","k":"h5UV0Zn0KHsrLRjjfdKH_Q"},{"kty":"oct","kid":"U1_CxxjNRjiAB7hK2EQY3A","k":"16kcqGVvvM_CWhG1fEQoag"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -52,7 +52,7 @@ https://tele5-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="SEXTA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="La Sexta" tvg-logo="",La Sexta
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fFcFEK5hTk2o2LmhThoxZA","k":"-YOYMLBuPQK0O9s4dPFJCw"},{"kty":"oct","kid":"JpGsT5M6SOmHZXEJW7RPiA","k":"ubQmUj4Sh1JK8wUZJUnCbg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"JpGsT5M6SOmHZXEJW7RPiA","k":"ubQmUj4Sh1JK8wUZJUnCbg"},{"kty":"oct","kid":"fFcFEK5hTk2o2LmhThoxZA","k":"-YOYMLBuPQK0O9s4dPFJCw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -92,7 +92,7 @@ https://tdttelemadrid-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MV1" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Estrenos" tvg-logo="",M+ Estrenos
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kvKdX0BXRWSeGakkPGPS8Q","k":"5-iGTAYgw-sZqiEgRquktA"},{"kty":"oct","kid":"igUEVVAcREeceSRJ4SGjaA","k":"mpsd92jzZrozdPlm6bv4Nw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"igUEVVAcREeceSRJ4SGjaA","k":"mpsd92jzZrozdPlm6bv4Nw"},{"kty":"oct","kid":"kvKdX0BXRWSeGakkPGPS8Q","k":"5-iGTAYgw-sZqiEgRquktA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -102,7 +102,7 @@ https://m1estrenos-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MHITS" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Hits" tvg-logo="",M+ Hits
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FS82lNDXSIag-sz-nPlVXg","k":"f450Z1YVMn1x937xIGAOZg"},{"kty":"oct","kid":"2OZvsHdOTqOfqPPz-vPwIg","k":"TzoosIuCxIis-7bYYUQSTw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2OZvsHdOTqOfqPPz-vPwIg","k":"TzoosIuCxIis-7bYYUQSTw"},{"kty":"oct","kid":"FS82lNDXSIag-sz-nPlVXg","k":"f450Z1YVMn1x937xIGAOZg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -112,7 +112,7 @@ https://m1hits-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MORIG" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Originales" tvg-logo="",M+ Originales
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"l39bM3ziS4Gh7Lpo_inZcw","k":"fVqdncF7pYJJJfhYZnCjpg"},{"kty":"oct","kid":"t4wl4Ff_SPKWaAkPcdAKMQ","k":"HkXrTq_-evFwR4AoIhQh0w"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"t4wl4Ff_SPKWaAkPcdAKMQ","k":"HkXrTq_-evFwR4AoIhQh0w"},{"kty":"oct","kid":"l39bM3ziS4Gh7Lpo_inZcw","k":"fVqdncF7pYJJJfhYZnCjpg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -142,7 +142,7 @@ https://mdocumentales-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MROMA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Romance" tvg-logo="",M+ Romance
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Q42EAC98RXiWcSwNz1EAyg","k":"RlkKVniAipY47ASBGLIjFw"},{"kty":"oct","kid":"vsjtXHEGR1-kLnHMbAXTOQ","k":"nguM6ILuZ1p6Hol7KWC5ZA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"vsjtXHEGR1-kLnHMbAXTOQ","k":"nguM6ILuZ1p6Hol7KWC5ZA"},{"kty":"oct","kid":"Q42EAC98RXiWcSwNz1EAyg","k":"RlkKVniAipY47ASBGLIjFw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -152,7 +152,7 @@ https://02popup-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MCLAS" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Clásicos" tvg-logo="",M+ Clásicos
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1XZS-b0GSXyZ9-fgPVlQzw","k":"8ulI_hcd0sAdjbfo9Oisqg"},{"kty":"oct","kid":"CaXAzwsfT2CdMyFnoeKskQ","k":"zKvKFRyfzcbqz3NAV8KIXw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CaXAzwsfT2CdMyFnoeKskQ","k":"zKvKFRyfzcbqz3NAV8KIXw"},{"kty":"oct","kid":"1XZS-b0GSXyZ9-fgPVlQzw","k":"8ulI_hcd0sAdjbfo9Oisqg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -172,7 +172,7 @@ https://accion-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CPCOME" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Comedia" tvg-logo="",M+ Comedia
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"vI6DAuMURuy2RI8GqTXIYQ","k":"WMWKu3zwdMvfj4U73-LvVQ"},{"kty":"oct","kid":"_HhDhRAJQKKIn2-u4PmbaQ","k":"al7oRMfgSD6aMeT2eZslcA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_HhDhRAJQKKIn2-u4PmbaQ","k":"al7oRMfgSD6aMeT2eZslcA"},{"kty":"oct","kid":"vI6DAuMURuy2RI8GqTXIYQ","k":"WMWKu3zwdMvfj4U73-LvVQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -202,7 +202,7 @@ https://mindie-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DCESP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Cine Español" tvg-logo="",M+ Cine Español
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DTiGDqGPT5SDLL03XifCPQ","k":"It8Z7OfZ6TROXAb2qhPqfw"},{"kty":"oct","kid":"xekKaeoySW-_jSPleVL0XA","k":"SuoeRo6ImDUMAm0xGvEKxw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"xekKaeoySW-_jSPleVL0XA","k":"SuoeRo6ImDUMAm0xGvEKxw"},{"kty":"oct","kid":"DTiGDqGPT5SDLL03XifCPQ","k":"It8Z7OfZ6TROXAb2qhPqfw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -212,7 +212,7 @@ https://espanol-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MAXAVA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="HBO Max Avances" tvg-logo="",HBO Max Avances
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lam7SS2VR2ia_U8eT3NM9Q","k":"e4fI7HCnVci5_kXKE7Avfw"},{"kty":"oct","kid":"ZBXud_uhSCWF9aJNMrB3kg","k":"iJ6qljkdC-UrGLaCdh9SQg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ZBXud_uhSCWF9aJNMrB3kg","k":"iJ6qljkdC-UrGLaCdh9SQg"},{"kty":"oct","kid":"lam7SS2VR2ia_U8eT3NM9Q","k":"e4fI7HCnVci5_kXKE7Avfw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -222,7 +222,7 @@ https://01max-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="SKYSHO" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="SkyShowtime 1" tvg-logo="",SkyShowtime 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1E3wfFR_TIOqygkrfgrDgw","k":"gH6kfeVZu08yIpkFiEhDJA"},{"kty":"oct","kid":"13i5zg17Q86o3VkxXQbrgQ","k":"zVs1xRYvGZG7vkGXAJ6U-A"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"13i5zg17Q86o3VkxXQbrgQ","k":"zVs1xRYvGZG7vkGXAJ6U-A"},{"kty":"oct","kid":"1E3wfFR_TIOqygkrfgrDgw","k":"gH6kfeVZu08yIpkFiEhDJA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -232,7 +232,7 @@ https://01sky-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="FLIX1" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Canal FlixOlé 1" tvg-logo="",Canal FlixOlé 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"RXsVmXCVSyOk58bhYujY5Q","k":"ldUEkC9a5yMc6Ug73JXmXA"},{"kty":"oct","kid":"_eK4wg8UT4yY07a1CqVddQ","k":"6Q24F0neBhbeR0tWQSGr4A"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"_eK4wg8UT4yY07a1CqVddQ","k":"6Q24F0neBhbeR0tWQSGr4A"},{"kty":"oct","kid":"RXsVmXCVSyOk58bhYujY5Q","k":"ldUEkC9a5yMc6Ug73JXmXA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -272,7 +272,7 @@ https://moviesaxn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BBDRA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="BBC Series" tvg-logo="",BBC Series
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wLiHpfHTSNWtXy2t9hcweA","k":"TCgpskP46yur9rr1Eu3kkQ"},{"kty":"oct","kid":"WFtefC4YSdCd7Flh_sCgGA","k":"dNXezhiLLxhl1sCora1TSw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WFtefC4YSdCd7Flh_sCgGA","k":"dNXezhiLLxhl1sCora1TSw"},{"kty":"oct","kid":"wLiHpfHTSNWtXy2t9hcweA","k":"TCgpskP46yur9rr1Eu3kkQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -292,7 +292,7 @@ https://topgearbbc-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="SQUI" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Squirrel" tvg-logo="",Squirrel
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"6eRFXI5STEmBPewUavOxuw","k":"xPbjJyhn0nARUNJbRXgvuQ"},{"kty":"oct","kid":"Y8jrxU5WSbywW-bsCIhKyQ","k":"4IjS0moEy9uEn1b0tvG3kQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Y8jrxU5WSbywW-bsCIhKyQ","k":"4IjS0moEy9uEn1b0tvG3kQ"},{"kty":"oct","kid":"6eRFXI5STEmBPewUavOxuw","k":"xPbjJyhn0nARUNJbRXgvuQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -302,7 +302,7 @@ https://tvsquirrel-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BEMAD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="BE MAD" tvg-logo="",BE MAD
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"U4qygFYGTJelUezAH2YwrQ","k":"55f-e6BvMop0GJordByxTg"},{"kty":"oct","kid":"FbIZqYXWTXagmZtOvPNf-w","k":"-2c_U7_JSMLEgASgXp3Akw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FbIZqYXWTXagmZtOvPNf-w","k":"-2c_U7_JSMLEgASgXp3Akw"},{"kty":"oct","kid":"U4qygFYGTJelUezAH2YwrQ","k":"55f-e6BvMop0GJordByxTg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -342,7 +342,7 @@ https://tvwarner-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="PCM" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Comedy Central" tvg-logo="",Comedy Central
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"o6gOVHwvQkukG9M_aiu_Pg","k":"dDmHzlPFXxF_PU7vpoQ7VA"},{"kty":"oct","kid":"r0ePODn3R7qHj5DjktJPvA","k":"3uC6oBT4BcVsKgH0pKteLA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"r0ePODn3R7qHj5DjktJPvA","k":"3uC6oBT4BcVsKgH0pKteLA"},{"kty":"oct","kid":"o6gOVHwvQkukG9M_aiu_Pg","k":"dDmHzlPFXxF_PU7vpoQ7VA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -352,7 +352,7 @@ https://comedycentral-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CL13" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Calle 13" tvg-logo="",Calle 13
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"pHi1uI08RV-0rG1rlYeTMA","k":"86Cq1b9SEmyQK5C-x-BTSw"},{"kty":"oct","kid":"0GYgcvMoSkGhZiYIMW7D-A","k":"VxbraCHT2Bliqlx_5R3tuQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0GYgcvMoSkGhZiYIMW7D-A","k":"VxbraCHT2Bliqlx_5R3tuQ"},{"kty":"oct","kid":"pHi1uI08RV-0rG1rlYeTMA","k":"86Cq1b9SEmyQK5C-x-BTSw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -362,7 +362,7 @@ https://calle13-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="COSMO" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="COSMO" tvg-logo="",COSMO
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WXrWFRasRMWSWozOBrnX6w","k":"BGH7f5hJ-_myaS8qmwZOTw"},{"kty":"oct","kid":"eVRj2QP4Sg6kwSjElqx1XQ","k":"VeBLr-FOeMfwvzjVmMs9ug"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"eVRj2QP4Sg6kwSjElqx1XQ","k":"VeBLr-FOeMfwvzjVmMs9ug"},{"kty":"oct","kid":"WXrWFRasRMWSWozOBrnX6w","k":"BGH7f5hJ-_myaS8qmwZOTw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -382,7 +382,7 @@ https://syfy-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="VEO7" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Veo7" tvg-logo="",Veo7
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"i5UMqZutTzCql0rdJ0JsiA","k":"jek3Tr0bppfOvdjJpBM-Aw"},{"kty":"oct","kid":"FGQ59z_8T0ao7VYPYmnaAQ","k":"eRrIvH0C2uspZ5xKHihPYQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FGQ59z_8T0ao7VYPYmnaAQ","k":"eRrIvH0C2uspZ5xKHihPYQ"},{"kty":"oct","kid":"i5UMqZutTzCql0rdJ0JsiA","k":"jek3Tr0bppfOvdjJpBM-Aw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -402,7 +402,7 @@ https://tdt13tv-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="ENERGY" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Energy" tvg-logo="",Energy
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"wChHv5BbQnCNq5gkWfuZEg","k":"JdBXud5jwG12XR-LHISuTg"},{"kty":"oct","kid":"mRR2QntSSy-HBl4HPRaAxw","k":"NDS7IEIOl_gC37I7Dd5Z4A"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mRR2QntSSy-HBl4HPRaAxw","k":"NDS7IEIOl_gC37I7Dd5Z4A"},{"kty":"oct","kid":"wChHv5BbQnCNq5gkWfuZEg","k":"JdBXud5jwG12XR-LHISuTg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -442,7 +442,7 @@ https://a3series-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="VAM2SD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Vamos 2" tvg-logo="",M+ Vamos 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"pnraUvabTS6IUe3UHHZHZA","k":"lLKRA-xbk5_a71gpV5ug-w"},{"kty":"oct","kid":"retk-OYJRLuxY8BPR87jRA","k":"-lWRDSrfEV1ApX0XEdwTBg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"retk-OYJRLuxY8BPR87jRA","k":"-lWRDSrfEV1ApX0XEdwTBg"},{"kty":"oct","kid":"pnraUvabTS6IUe3UHHZHZA","k":"lLKRA-xbk5_a71gpV5ug-w"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -482,7 +482,7 @@ https://mlaliga-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZNLI" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN LALIGA" tvg-logo="",DAZN LALIGA
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"z36zhiOzRqS6LDlsWKa2_g","k":"lvExD6617qSeuEGZPIaqtg"},{"kty":"oct","kid":"4_t0CrLsTNWfsEW0049mRA","k":"SCc6SrDpQtzeUhlxwuqPFA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4_t0CrLsTNWfsEW0049mRA","k":"SCc6SrDpQtzeUhlxwuqPFA"},{"kty":"oct","kid":"z36zhiOzRqS6LDlsWKa2_g","k":"lvExD6617qSeuEGZPIaqtg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -522,7 +522,7 @@ https://02ligdazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MLIGS2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="LALIGA TV HYPERMOTION 2" tvg-logo="",LALIGA TV HYPERMOTION 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Txste8JNRp6pLPt9daUbvQ","k":"t0ldUYkY7jqPEW9Xj_zb3g"},{"kty":"oct","kid":"89BYa_6bT-GgukmqGX3aQQ","k":"4qliMJdd9Yyr66W5bs8dbQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"89BYa_6bT-GgukmqGX3aQQ","k":"4qliMJdd9Yyr66W5bs8dbQ"},{"kty":"oct","kid":"Txste8JNRp6pLPt9daUbvQ","k":"t0ldUYkY7jqPEW9Xj_zb3g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -552,7 +552,7 @@ https://02campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones  3" tvg-logo="",M+ Liga de Campeones  3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"LyT-QP4pRsy7dbWnG3SXMg","k":"GVP48_HlGb7t33uM1G0L9Q"},{"kty":"oct","kid":"ilXRVFRHR_2HfIWYMLW9zA","k":"zEVxudKVK2BUXvbiQxToNw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ilXRVFRHR_2HfIWYMLW9zA","k":"zEVxudKVK2BUXvbiQxToNw"},{"kty":"oct","kid":"LyT-QP4pRsy7dbWnG3SXMg","k":"GVP48_HlGb7t33uM1G0L9Q"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -562,7 +562,7 @@ https://03campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CPDEP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Deportes" tvg-logo="",M+ Deportes
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0CawMFaYTbar2lcIJnH6JQ","k":"xGQ1MV-sQXPoKD4585nXRg"},{"kty":"oct","kid":"Mjwt_h_cTECdHy-5xtGMmA","k":"ShAPfIoG8X_akO0Hb2p98g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Mjwt_h_cTECdHy-5xtGMmA","k":"ShAPfIoG8X_akO0Hb2p98g"},{"kty":"oct","kid":"0CawMFaYTbar2lcIJnH6JQ","k":"xGQ1MV-sQXPoKD4585nXRg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -582,7 +582,7 @@ https://2multidep-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="USOP2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Deportes 3" tvg-logo="",M+ Deportes 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9V3poQHhQnS_uIJmV0F4pA","k":"RsG6dMyB4JDJSfxlX1AR8Q"},{"kty":"oct","kid":"32f_KUBAQSCNb0YeX7My0w","k":"7BKU5c3kFYU98eWHmObjsg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"32f_KUBAQSCNb0YeX7My0w","k":"7BKU5c3kFYU98eWHmObjsg"},{"kty":"oct","kid":"9V3poQHhQnS_uIJmV0F4pA","k":"RsG6dMyB4JDJSfxlX1AR8Q"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -592,7 +592,7 @@ https://3multidep-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MBALCT" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Baloncesto" tvg-logo="",M+ Baloncesto
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"NlfLD3UjT0-xRh8XneSe3w","k":"oRy_76vKZw06ZmEvcBzyQw"},{"kty":"oct","kid":"HokIr-kyTAGzT5aN7R0BUQ","k":"HJnTj_3YYOPoncGpvUGbrA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"HokIr-kyTAGzT5aN7R0BUQ","k":"HJnTj_3YYOPoncGpvUGbrA"},{"kty":"oct","kid":"NlfLD3UjT0-xRh8XneSe3w","k":"oRy_76vKZw06ZmEvcBzyQw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -602,7 +602,7 @@ https://1mbasket-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MBALC2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Baloncesto 2" tvg-logo="",M+ Baloncesto 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"chcUplEHTN-mnQ79HhvIYw","k":"rB0W0Yerjt3GmcWFJTVaaw"},{"kty":"oct","kid":"gOrEH3dtQsCn9bSUW4iyew","k":"_xeEieGQMlSNKzdRe6pBxw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"gOrEH3dtQsCn9bSUW4iyew","k":"_xeEieGQMlSNKzdRe6pBxw"},{"kty":"oct","kid":"chcUplEHTN-mnQ79HhvIYw","k":"rB0W0Yerjt3GmcWFJTVaaw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -612,7 +612,7 @@ https://2mbasket-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="GOLF+" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Golf" tvg-logo="",M+ Golf
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-qVh6_dqTT-qxTb9VtOTBw","k":"ZFYDNFOxt6jiYXHqxDhibw"},{"kty":"oct","kid":"FIl-NlhaTZyuphCkVNUm-Q","k":"87WF5GGiGtxiyE1IusD-Yw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FIl-NlhaTZyuphCkVNUm-Q","k":"87WF5GGiGtxiyE1IusD-Yw"},{"kty":"oct","kid":"-qVh6_dqTT-qxTb9VtOTBw","k":"ZFYDNFOxt6jiYXHqxDhibw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -622,7 +622,7 @@ https://mgolf-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="GOLF2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Golf 2" tvg-logo="",M+ Golf 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Rwr03eo9RPiqF5Z411pauQ","k":"8ogmSVyprwt7153TlHw9-g"},{"kty":"oct","kid":"w-YCTE6LQQ6s3J6KTJIcBA","k":"Ht_cdzZdoC9AKACZp80RAQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"w-YCTE6LQQ6s3J6KTJIcBA","k":"Ht_cdzZdoC9AKACZp80RAQ"},{"kty":"oct","kid":"Rwr03eo9RPiqF5Z411pauQ","k":"8ogmSVyprwt7153TlHw9-g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -632,7 +632,7 @@ https://2golf-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MVF1" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN F1" tvg-logo="",DAZN F1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"UgdQf6KsS-KieeDTd_Sh0w","k":"tbASqKK4T4Nuq11r979B2g"},{"kty":"oct","kid":"An9ParnvQLOUOkf92Z86bA","k":"IsaRrdJnO9Ty9VUcUwC1Dg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"An9ParnvQLOUOkf92Z86bA","k":"IsaRrdJnO9Ty9VUcUwC1Dg"},{"kty":"oct","kid":"UgdQf6KsS-KieeDTd_Sh0w","k":"tbASqKK4T4Nuq11r979B2g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -642,7 +642,7 @@ https://formula1-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="M1SD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN 1" tvg-logo="",DAZN 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"iVzLseW9SuK8Wg5WE8jbrg","k":"etsN41swBxv8JKRasQx0yA"},{"kty":"oct","kid":"zVLlDxb7QxKJ_-cILN8AYg","k":"vrG1yapCCe01Qvhh2VRAMw"},{"kty":"oct","kid":"rFwsPgd8RAKlqCpzx-c6PQ","k":"I2p9rMbNtdt8wB_xtm9eUQ"},{"kty":"oct","kid":"CR2ZYpe-SZiulAVhdGPvoQ","k":"Jtlbnp4diLSSyFfOo2Za-g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rFwsPgd8RAKlqCpzx-c6PQ","k":"I2p9rMbNtdt8wB_xtm9eUQ"},{"kty":"oct","kid":"iVzLseW9SuK8Wg5WE8jbrg","k":"etsN41swBxv8JKRasQx0yA"},{"kty":"oct","kid":"zVLlDxb7QxKJ_-cILN8AYg","k":"vrG1yapCCe01Qvhh2VRAMw"},{"kty":"oct","kid":"CR2ZYpe-SZiulAVhdGPvoQ","k":"Jtlbnp4diLSSyFfOo2Za-g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -652,7 +652,7 @@ https://01dazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="M2SD" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN 2" tvg-logo="",DAZN 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-W0dFGepSQWwVtWcfCzH-A","k":"kjOOYmKhzrZ3tcMtIYYKKg"},{"kty":"oct","kid":"q3cUR63xQR2VgpDrMF-WZg","k":"aJDQLo10mHzc6rr7j5NSJw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"q3cUR63xQR2VgpDrMF-WZg","k":"aJDQLo10mHzc6rr7j5NSJw"},{"kty":"oct","kid":"-W0dFGepSQWwVtWcfCzH-A","k":"kjOOYmKhzrZ3tcMtIYYKKg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -662,7 +662,7 @@ https://02dazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZBA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN Baloncesto" tvg-logo="",DAZN Baloncesto
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"15oa4Z0fQbeCi3_MLRX8PA","k":"e1chSob2UDI-FZC1nM5qig"},{"kty":"oct","kid":"rWMgDTsNQPaP8WEpNZbO2Q","k":"ma9uvQj4HkWy5iCJ0c44_Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rWMgDTsNQPaP8WEpNZbO2Q","k":"ma9uvQj4HkWy5iCJ0c44_Q"},{"kty":"oct","kid":"15oa4Z0fQbeCi3_MLRX8PA","k":"e1chSob2UDI-FZC1nM5qig"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -672,7 +672,7 @@ https://1basketdazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZB2" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN Baloncesto 2" tvg-logo="",DAZN Baloncesto 2
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BP8lEnZDQHCA-nzYionLfA","k":"kTZXrg5sNB3JVqliYejwqw"},{"kty":"oct","kid":"7uiydWGvQH-C0xG0RN8sMg","k":"vWisPUwWSO5Errznan7zXg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"7uiydWGvQH-C0xG0RN8sMg","k":"vWisPUwWSO5Errznan7zXg"},{"kty":"oct","kid":"BP8lEnZDQHCA-nzYionLfA","k":"kTZXrg5sNB3JVqliYejwqw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -682,7 +682,7 @@ https://2basketdazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZB3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN Baloncesto 3" tvg-logo="",DAZN Baloncesto 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"gkriXdCqR06pHPPDzsjZNw","k":"arXpMzQZWwNn_5znRDP5xw"},{"kty":"oct","kid":"rVfQW3g6QgK6Mj1vQs8UtA","k":"c7w6vpRjhO2NWeOvvSG5kA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"rVfQW3g6QgK6Mj1vQs8UtA","k":"c7w6vpRjhO2NWeOvvSG5kA"},{"kty":"oct","kid":"gkriXdCqR06pHPPDzsjZNw","k":"arXpMzQZWwNn_5znRDP5xw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -692,7 +692,7 @@ https://3basketdazn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="ESP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Eurosport 1" tvg-logo="",Eurosport 1
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"tpWA3XV4RSuw-Uqv2Gc79g","k":"aKR7ypIY5j9nYbizQWVskg"},{"kty":"oct","kid":"OCkhrdAoTn6vDSkfvwOvHQ","k":"i-VPPTYoL5fnaafoeYt9aw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"OCkhrdAoTn6vDSkfvwOvHQ","k":"i-VPPTYoL5fnaafoeYt9aw"},{"kty":"oct","kid":"tpWA3XV4RSuw-Uqv2Gc79g","k":"aKR7ypIY5j9nYbizQWVskg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -712,7 +712,7 @@ https://eurosport2-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="GOL" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="GOL" tvg-logo="",GOL
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"2om-yYU3Q1GWqjz9ea0tmA","k":"vAzbJXfRYjNwYljWXfCIMQ"},{"kty":"oct","kid":"kowMT-aXSIyvUi7Lx6OIJQ","k":"UmXmryIvhfUj6mRrg-ijYg"},{"kty":"oct","kid":"C7F1YYqHQ2Kc8YpoMPb2ug","k":"MMmWXnlKLyOaJrhQ-8MTyA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"C7F1YYqHQ2Kc8YpoMPb2ug","k":"MMmWXnlKLyOaJrhQ-8MTyA"},{"kty":"oct","kid":"kowMT-aXSIyvUi7Lx6OIJQ","k":"UmXmryIvhfUj6mRrg-ijYg"},{"kty":"oct","kid":"2om-yYU3Q1GWqjz9ea0tmA","k":"vAzbJXfRYjNwYljWXfCIMQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -722,7 +722,7 @@ https://goltv-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="TDEP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Teledeporte" tvg-logo="",Teledeporte
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"cAzK271pSn2uWzNP2SfuAw","k":"8fTLgKoPMBHSrYFl5WKDfA"},{"kty":"oct","kid":"49wJP8A8QaCY3C2IEozg7w","k":"50W1uEppTuFkYULDGYx0pQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"49wJP8A8QaCY3C2IEozg7w","k":"50W1uEppTuFkYULDGYx0pQ"},{"kty":"oct","kid":"cAzK271pSn2uWzNP2SfuAw","k":"8fTLgKoPMBHSrYFl5WKDfA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -732,7 +732,7 @@ https://teledeporte-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="REALM" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Real Madrid TV" tvg-logo="",Real Madrid TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AeEfkC9MSIWv1ddsAmBaaQ","k":"lSpa-z6yk1qi1OaMLOAReQ"},{"kty":"oct","kid":"CLJTm6c2QfKL_pQDNwZSng","k":"TVM1K7aVDhCPcyzhNIGY1w"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"CLJTm6c2QfKL_pQDNwZSng","k":"TVM1K7aVDhCPcyzhNIGY1w"},{"kty":"oct","kid":"AeEfkC9MSIWv1ddsAmBaaQ","k":"lSpa-z6yk1qi1OaMLOAReQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -742,7 +742,7 @@ https://realmadrid-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CAZPES" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Caza y Pesca" tvg-logo="",Caza y Pesca
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"qST_-Zh-TTO5igcnKqL4xA","k":"qe_0pntumCEOXXlVOkR7Uw"},{"kty":"oct","kid":"JXhqh0K-QiKsnVb6L6t4JQ","k":"g8SR-lb20IL_NE4KFfd8vQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"JXhqh0K-QiKsnVb6L6t4JQ","k":"g8SR-lb20IL_NE4KFfd8vQ"},{"kty":"oct","kid":"qST_-Zh-TTO5igcnKqL4xA","k":"qe_0pntumCEOXXlVOkR7Uw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -762,7 +762,7 @@ https://geonat-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="NATGW" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Nat Geo Wild" tvg-logo="",Nat Geo Wild
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"vJGI0CckQNO6zjKTsy1EMg","k":"ZOqkZnMfvRs4iIS8MLQMkw"},{"kty":"oct","kid":"mNBWQl7aS6WeMjEaT5aOJQ","k":"IQL_G99IsCaqk2BeQkDD1Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mNBWQl7aS6WeMjEaT5aOJQ","k":"IQL_G99IsCaqk2BeQkDD1Q"},{"kty":"oct","kid":"vJGI0CckQNO6zjKTsy1EMg","k":"ZOqkZnMfvRs4iIS8MLQMkw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -772,7 +772,7 @@ https://wildnatgeo-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BBHIS" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="BBC History" tvg-logo="",BBC History
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"d0VtEzhESb2DsPVjKuvnAQ","k":"e2oc8xWwPhcZH2xic6kuvQ"},{"kty":"oct","kid":"01S5SmW-TeyJEnwJX24Qng","k":"Xy9aESp5deNOhCnrXYamAQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"01S5SmW-TeyJEnwJX24Qng","k":"Xy9aESp5deNOhCnrXYamAQ"},{"kty":"oct","kid":"d0VtEzhESb2DsPVjKuvnAQ","k":"e2oc8xWwPhcZH2xic6kuvQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -782,7 +782,7 @@ https://historybbc-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DCR" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Discovery" tvg-logo="",Discovery
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"L8oPl4mDSUelwbk2GkjykQ","k":"BPQz2oSaNDIqnd4npJG-Wg"},{"kty":"oct","kid":"EL_ihNMrR3WqDzep4I2PnA","k":"5S4oXx_0o3_FBHqMhXKt8Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"EL_ihNMrR3WqDzep4I2PnA","k":"5S4oXx_0o3_FBHqMhXKt8Q"},{"kty":"oct","kid":"L8oPl4mDSUelwbk2GkjykQ","k":"BPQz2oSaNDIqnd4npJG-Wg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -802,7 +802,7 @@ https://earthbbc-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DCRMAX" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DMAX" tvg-logo="",DMAX
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fK0Lqsx_QO2Rods95hw-cA","k":"vrLs0CjRkE33zJSkHu_RWg"},{"kty":"oct","kid":"4LZc30jmQUq9q-sgurFCcQ","k":"oWZGy3mXyl_ll6YEf5Kl7Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4LZc30jmQUq9q-sgurFCcQ","k":"oWZGy3mXyl_ll6YEf5Kl7Q"},{"kty":"oct","kid":"fK0Lqsx_QO2Rods95hw-cA","k":"vrLs0CjRkE33zJSkHu_RWg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -822,7 +822,7 @@ https://foodbbc-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BBCLIF" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="BBC Lifestyle" tvg-logo="",BBC Lifestyle
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"1S16Uwp_SAma-rgxBp7-2g","k":"tJAjxBelX-hy3FimLdQRqQ"},{"kty":"oct","kid":"eudVR9MTQ-e36zYv8If6tQ","k":"sgSep4Tc4K4JC6LZNpFF4Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"eudVR9MTQ-e36zYv8If6tQ","k":"sgSep4Tc4K4JC6LZNpFF4Q"},{"kty":"oct","kid":"1S16Uwp_SAma-rgxBp7-2g","k":"tJAjxBelX-hy3FimLdQRqQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -862,7 +862,7 @@ https://nova-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MEGA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Mega" tvg-logo="",Mega
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"qQsaIvvQRmmKP3w0W6jxXg","k":"wUhiVHnfcGs3ZJu7Nx4QNg"},{"kty":"oct","kid":"VPMlsoxOTfGQI-9eXG9F6g","k":"lQbBBjJ_77pM1LAkzn9gFQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"VPMlsoxOTfGQI-9eXG9F6g","k":"lQbBBjJ_77pM1LAkzn9gFQ"},{"kty":"oct","kid":"qQsaIvvQRmmKP3w0W6jxXg","k":"wUhiVHnfcGs3ZJu7Nx4QNg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -872,7 +872,7 @@ https://mega-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="TEN" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Ten" tvg-logo="",Ten
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"tR5R2iVERn-dXtXP6bgq-w","k":"5vWVncpFKj3xOsD5KzD_9g"},{"kty":"oct","kid":"ZvRWxD4gQ6-fOJb4NM5ybA","k":"hQtLlqKskqcmAQeYRW6QRA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ZvRWxD4gQ6-fOJb4NM5ybA","k":"hQtLlqKskqcmAQeYRW6QRA"},{"kty":"oct","kid":"tR5R2iVERn-dXtXP6bgq-w","k":"5vWVncpFKj3xOsD5KzD_9g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -892,7 +892,7 @@ https://babytv-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="PLAYDC" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Disney Channel" tvg-logo="",Disney Channel
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"76r6-rvUTNKFJIu6QU3s_A","k":"XK9sqK-ys6U4uvp6n81Apw"},{"kty":"oct","kid":"Yhf7qa27RDif98ealYHnww","k":"06m7mlrS1n8LfZq7FuwHAw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Yhf7qa27RDif98ealYHnww","k":"06m7mlrS1n8LfZq7FuwHAw"},{"kty":"oct","kid":"76r6-rvUTNKFJIu6QU3s_A","k":"XK9sqK-ys6U4uvp6n81Apw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -922,7 +922,7 @@ https://nickelodeon-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DWSP" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Dreamworks" tvg-logo="",Dreamworks
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Dd0UHpJBSDmZsIi4NvjAfQ","k":"MuajIFfs3gyIaVDfcJSnWw"},{"kty":"oct","kid":"9YCaAEjnThmyU0zIIGhl3w","k":"uBr3o3vmb7xHEIYZbC3noQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9YCaAEjnThmyU0zIIGhl3w","k":"uBr3o3vmb7xHEIYZbC3noQ"},{"kty":"oct","kid":"Dd0UHpJBSDmZsIi4NvjAfQ","k":"MuajIFfs3gyIaVDfcJSnWw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -932,7 +932,7 @@ https://dreamworks-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BOING" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Boing" tvg-logo="",Boing
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Hk2QMrsvSVuLLR760dVBZw","k":"-UGW1c17wTJOtW1sduXRgA"},{"kty":"oct","kid":"Zpq7dqzlTnCEMJT_j0gRhQ","k":"jT54TsVDqdtCxEYiheVN0Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Zpq7dqzlTnCEMJT_j0gRhQ","k":"jT54TsVDqdtCxEYiheVN0Q"},{"kty":"oct","kid":"Hk2QMrsvSVuLLR760dVBZw","k":"-UGW1c17wTJOtW1sduXRgA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -942,7 +942,7 @@ https://boing-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CLANTV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Clan TVE" tvg-logo="",Clan TVE
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"A8hcGvyGStmIT_OSqNnA9g","k":"-Tp2G7BgYtqtG6uMx-lLCw"},{"kty":"oct","kid":"0oOIWZj3RpOB8h4OmCM0xw","k":"xLQfVR2rPRucg7X5NsdpsQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0oOIWZj3RpOB8h4OmCM0xw","k":"xLQfVR2rPRucg7X5NsdpsQ"},{"kty":"oct","kid":"A8hcGvyGStmIT_OSqNnA9g","k":"-Tp2G7BgYtqtG6uMx-lLCw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -952,7 +952,7 @@ https://clan-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MTV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="MTV" tvg-logo="",MTV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WE-CwOraRJ-vzbcaZSaDgA","k":"l0cR9bWTL1Ko2igK_B05YQ"},{"kty":"oct","kid":"i0wnLSymRKmRkLm_glFsSg","k":"5uBmSgdD8Ng-1nSS0XjGYA"},{"kty":"oct","kid":"1ZJxFly0SpWUMgECdmcotQ","k":"UA1qNADW9ZtHT6ADm5mx5g"},{"kty":"oct","kid":"e-6wXOzfQV-VMnmxGKm-Zg","k":"UGML-iMj3e_TsoyEKs4_rQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"WE-CwOraRJ-vzbcaZSaDgA","k":"l0cR9bWTL1Ko2igK_B05YQ"},{"kty":"oct","kid":"e-6wXOzfQV-VMnmxGKm-Zg","k":"UGML-iMj3e_TsoyEKs4_rQ"},{"kty":"oct","kid":"i0wnLSymRKmRkLm_glFsSg","k":"5uBmSgdD8Ng-1nSS0XjGYA"},{"kty":"oct","kid":"1ZJxFly0SpWUMgECdmcotQ","k":"UA1qNADW9ZtHT6ADm5mx5g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -982,7 +982,7 @@ https://24horas-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="BBC" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="BBC News" tvg-logo="",BBC News
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"jxkTsopxSAqvp-VFgHpHuA","k":"OO3y19vTZ9uGDJ3Ue1Li9g"},{"kty":"oct","kid":"-vAqKqC6SbS7UaYKaT6_dg","k":"sqx4P_SbJkcraWH3xnb2MA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"-vAqKqC6SbS7UaYKaT6_dg","k":"sqx4P_SbJkcraWH3xnb2MA"},{"kty":"oct","kid":"jxkTsopxSAqvp-VFgHpHuA","k":"OO3y19vTZ9uGDJ3Ue1Li9g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -992,7 +992,7 @@ https://worldbbc-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CNN" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="CNN Int" tvg-logo="",CNN Int
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"sQlSTC30RcedfJlRmVUcdQ","k":"UFz8IPs-LDhM5XSL3TLIjA"},{"kty":"oct","kid":"qUdFwreyQIWOJvm2BfAQ2A","k":"QJRhkI2_qaRnedfgCGCxug"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"qUdFwreyQIWOJvm2BfAQ2A","k":"QJRhkI2_qaRnedfgCGCxug"},{"kty":"oct","kid":"sQlSTC30RcedfJlRmVUcdQ","k":"UFz8IPs-LDhM5XSL3TLIjA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1002,7 +1002,7 @@ https://intcnn-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="ENW" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Euronews" tvg-logo="",Euronews
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Wp-uBj-1ROCkJGyjabPRbA","k":"NGrI3gUtm0HfDSff5wWe1A"},{"kty":"oct","kid":"0VTLB_m5QBibssYs0KC0xg","k":"J8C5v9hWDSh7tP8uLFWaHw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"0VTLB_m5QBibssYs0KC0xg","k":"J8C5v9hWDSh7tP8uLFWaHw"},{"kty":"oct","kid":"Wp-uBj-1ROCkJGyjabPRbA","k":"NGrI3gUtm0HfDSff5wWe1A"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1022,7 +1022,7 @@ https://aljazeera-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="FRANCE" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="FRANCE24 (FR)" tvg-logo="",FRANCE24 (FR)
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"hGTjnApzSzKwgSDTY-ZHEg","k":"EC9nCEei11N0W6_x2c-OUg"},{"kty":"oct","kid":"uDm5KBxcSJ-T1o9UOjzUvw","k":"JX5tjI_vHp-Dh8w01xn8hg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"uDm5KBxcSJ-T1o9UOjzUvw","k":"JX5tjI_vHp-Dh8w01xn8hg"},{"kty":"oct","kid":"hGTjnApzSzKwgSDTY-ZHEg","k":"EC9nCEei11N0W6_x2c-OUg"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1032,7 +1032,7 @@ https://24france-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="INTEUA" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="1+1 Internacional" tvg-logo="",1+1 Internacional
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"tEoHPV4JTGKtaQDkZ2_bIA","k":"2qNvvjThO21lqkoUwGai7A"},{"kty":"oct","kid":"kfZfBSDnSR2KMojCVompyA","k":"PX3iE0FTYUl1uqnoxeiWtg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"kfZfBSDnSR2KMojCVompyA","k":"PX3iE0FTYUl1uqnoxeiWtg"},{"kty":"oct","kid":"tEoHPV4JTGKtaQDkZ2_bIA","k":"2qNvvjThO21lqkoUwGai7A"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1042,7 +1042,7 @@ https://11int-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="NBC" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="CNBC" tvg-logo="",CNBC
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"TIW0V91XR8qZQrDl6wfOTQ","k":"M4y_iwhx4V918vEPaEkvnA"},{"kty":"oct","kid":"7wZvYGIjSeSa1ocrWReQzw","k":"0ZBfjt2hcF9RcS6CBI2NzA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"7wZvYGIjSeSa1ocrWReQzw","k":"0ZBfjt2hcF9RcS6CBI2NzA"},{"kty":"oct","kid":"TIW0V91XR8qZQrDl6wfOTQ","k":"M4y_iwhx4V918vEPaEkvnA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1072,7 +1072,7 @@ https://tvbloomberg-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="INTECO" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="El Toro TV" tvg-logo="",El Toro TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"nItfOeGdRV2opA6ZCna6Ew","k":"kUF3VhRWuRpz1OdUEBztGw"},{"kty":"oct","kid":"q67XKDqXQ_KIWAUPgk4OGg","k":"tDKBQao95wOR2X6s945BBw"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"q67XKDqXQ_KIWAUPgk4OGg","k":"tDKBQao95wOR2X6s945BBw"},{"kty":"oct","kid":"nItfOeGdRV2opA6ZCna6Ew","k":"kUF3VhRWuRpz1OdUEBztGw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1082,7 +1082,7 @@ https://eltorotv-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="NEGOTV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Negocios TV" tvg-logo="",Negocios TV
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"cUKc7bX6RlKIWEGnGeUbSw","k":"cxBDNkzNT1O6-Ch2oOKkuA"},{"kty":"oct","kid":"oyO-fOUVRzOC5saoIxLxyw","k":"nz9P8t0j5HJkLRtNa7XT0g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"oyO-fOUVRzOC5saoIxLxyw","k":"nz9P8t0j5HJkLRtNa7XT0g"},{"kty":"oct","kid":"cUKc7bX6RlKIWEGnGeUbSw","k":"cxBDNkzNT1O6-Ch2oOKkuA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1112,7 +1112,7 @@ https://tvucl-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="RED" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Canal RED" tvg-logo="",Canal RED
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"EZJd60QzS4KYIBN7IC619Q","k":"RFRG6lxH5P5plvA-_eUWxA"},{"kty":"oct","kid":"i3UqJ8KITV2QEzwT7ZF29w","k":"NkOCJoGnJZLHHr6o50nGGg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"i3UqJ8KITV2QEzwT7ZF29w","k":"NkOCJoGnJZLHHr6o50nGGg"},{"kty":"oct","kid":"EZJd60QzS4KYIBN7IC619Q","k":"RFRG6lxH5P5plvA-_eUWxA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1122,7 +1122,7 @@ https://redcanal-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="ANTV" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="Canal Sur Andalucía" tvg-logo="",Canal Sur Andalucía
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"MXRZoEQlSjeFYjFdvwM-sA","k":"b2RBBbtRossEGIOkdLWCSw"},{"kty":"oct","kid":"SGTLQ8XKRdW2RZ7xdPo4CQ","k":"MCt2W1NJ_ZTPj7A_tzJBEA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"SGTLQ8XKRdW2RZ7xdPo4CQ","k":"MCt2W1NJ_ZTPj7A_tzJBEA"},{"kty":"oct","kid":"MXRZoEQlSjeFYjFdvwM-sA","k":"b2RBBbtRossEGIOkdLWCSw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1232,7 +1232,7 @@ https://3segdiv-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones  4" tvg-logo="",M+ Liga de Campeones  4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"fPsGfQopSp2TR7gbhfi7GQ","k":"Y5rMCC3Xp2CPgCVmp3DUBQ"},{"kty":"oct","kid":"9RZgDnvuQM-q7eeQM_99Cg","k":"MEHPbhHEaXVq8G4oSFVzfQ"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"9RZgDnvuQM-q7eeQM_99Cg","k":"MEHPbhHEaXVq8G4oSFVzfQ"},{"kty":"oct","kid":"fPsGfQopSp2TR7gbhfi7GQ","k":"Y5rMCC3Xp2CPgCVmp3DUBQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1242,7 +1242,7 @@ https://04campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 5" tvg-logo="",M+ Liga de Campeones 5
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"lUbsqnhaTpCJXfzCuUegow","k":"bdnphvWZ2C2nacCLntquEQ"},{"kty":"oct","kid":"FKyKWd4FRqO137_wbE33BA","k":"UDuyBXErKnSZ0tjvhfMN-A"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"FKyKWd4FRqO137_wbE33BA","k":"UDuyBXErKnSZ0tjvhfMN-A"},{"kty":"oct","kid":"lUbsqnhaTpCJXfzCuUegow","k":"bdnphvWZ2C2nacCLntquEQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1252,7 +1252,7 @@ https://05campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP5" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 6" tvg-logo="",M+ Liga de Campeones 6
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ir63hFyPTumF67ziwDhQUA","k":"WoNRnnB7EdYddo1ikLoM1g"},{"kty":"oct","kid":"h4CUi6X0QbCLUvzhA9qFaA","k":"HrXquOYCaBCy2SwwjKJMgg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"h4CUi6X0QbCLUvzhA9qFaA","k":"HrXquOYCaBCy2SwwjKJMgg"},{"kty":"oct","kid":"ir63hFyPTumF67ziwDhQUA","k":"WoNRnnB7EdYddo1ikLoM1g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1272,7 +1272,7 @@ https://07campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP7" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 8" tvg-logo="",M+ Liga de Campeones 8
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"T-4pERwOQI6zjdNkgF35kw","k":"LvBACVIc3jAA5ttywPk_-Q"},{"kty":"oct","kid":"Dm5QMu-RRumpcoHh9WVxDg","k":"EtVipMeS3Z3JtvnNncIZPA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Dm5QMu-RRumpcoHh9WVxDg","k":"EtVipMeS3Z3JtvnNncIZPA"},{"kty":"oct","kid":"T-4pERwOQI6zjdNkgF35kw","k":"LvBACVIc3jAA5ttywPk_-Q"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1282,7 +1282,7 @@ https://08campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP8" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 9" tvg-logo="",M+ Liga de Campeones 9
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ZJJNJeQlSbG_k7VTay67lw","k":"eZ202RCi-416lSSRizeQAQ"},{"kty":"oct","kid":"nB090_yXRw-VWolJL9H-Wg","k":"FrnlLkS6hcps2P9_emfFpQ"},{"kty":"oct","kid":"L9GBO_R9S2iBgH69u4bNlg","k":"sxtrzflTmZaU5hmepvxMXw"},{"kty":"oct","kid":"THGfKKroTj-YQwT9j-rmmg","k":"bme5-Nkkpg1rDXwvAwTG7Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"THGfKKroTj-YQwT9j-rmmg","k":"bme5-Nkkpg1rDXwvAwTG7Q"},{"kty":"oct","kid":"L9GBO_R9S2iBgH69u4bNlg","k":"sxtrzflTmZaU5hmepvxMXw"},{"kty":"oct","kid":"ZJJNJeQlSbG_k7VTay67lw","k":"eZ202RCi-416lSSRizeQAQ"},{"kty":"oct","kid":"nB090_yXRw-VWolJL9H-Wg","k":"FrnlLkS6hcps2P9_emfFpQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1302,7 +1302,7 @@ https://10campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP10" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 11" tvg-logo="",M+ Liga de Campeones 11
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"5vpdgPGHRzScQaWkyYlrvQ","k":"KYPPn2FY47ZovLnNuukZjQ"},{"kty":"oct","kid":"mfdM25HmQYyiN9J8k3wR1w","k":"2jT_pMkXMO7PCOJT_fBTAg"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"mfdM25HmQYyiN9J8k3wR1w","k":"2jT_pMkXMO7PCOJT_fBTAg"},{"kty":"oct","kid":"5vpdgPGHRzScQaWkyYlrvQ","k":"KYPPn2FY47ZovLnNuukZjQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1312,7 +1312,7 @@ https://11campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="CHAP11" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Liga de Campeones 12" tvg-logo="",M+ Liga de Campeones 12
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"b9tn7todRE-bcv0_wswI0A","k":"25GnvFzkTKc-iXoCgvpi6g"},{"kty":"oct","kid":"BUbb0fT3QQiyuMYLhHOtUw","k":"j0rAKefTFhkfr05s_XCQ0g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"BUbb0fT3QQiyuMYLhHOtUw","k":"j0rAKefTFhkfr05s_XCQ0g"},{"kty":"oct","kid":"b9tn7todRE-bcv0_wswI0A","k":"25GnvFzkTKc-iXoCgvpi6g"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1332,7 +1332,7 @@ https://13campeones-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="USOP3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Deportes 4" tvg-logo="",M+ Deportes 4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"ki985VqFQT-EK2-pxBZdKQ","k":"CF9H4UGcCq5hddQEsBtyfw"},{"kty":"oct","kid":"DOGwAPeSS7C57YgWjWFDTg","k":"8GDzla_ZifpG8K3JQyWA0Q"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"DOGwAPeSS7C57YgWjWFDTg","k":"8GDzla_ZifpG8K3JQyWA0Q"},{"kty":"oct","kid":"ki985VqFQT-EK2-pxBZdKQ","k":"CF9H4UGcCq5hddQEsBtyfw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1352,7 +1352,7 @@ https://5multidep-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MULTI8" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Deportes 6" tvg-logo="",M+ Deportes 6
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"7jR20UnIR8G5g4hy3BpkWg","k":"zwBbjKLU6eu2UQcAAXXh6w"},{"kty":"oct","kid":"id3IegNNT4mdgQrr4HyYww","k":"iE_upozxfIkCLHWW2Hvd2g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"id3IegNNT4mdgQrr4HyYww","k":"iE_upozxfIkCLHWW2Hvd2g"},{"kty":"oct","kid":"7jR20UnIR8G5g4hy3BpkWg","k":"zwBbjKLU6eu2UQcAAXXh6w"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1362,7 +1362,7 @@ https://6multidep-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="MBALC3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="M+ Baloncesto 3" tvg-logo="",M+ Baloncesto 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Vy7pDwaeQ6q1VDSCfYrhZw","k":"dGh5Bn2w287Zho8TuMIbQA"},{"kty":"oct","kid":"I3BMrCx7SxGWh0GnjCbcYg","k":"umdOVSSy9hezTN9P_PAP0g"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"I3BMrCx7SxGWh0GnjCbcYg","k":"umdOVSSy9hezTN9P_PAP0g"},{"kty":"oct","kid":"Vy7pDwaeQ6q1VDSCfYrhZw","k":"dGh5Bn2w287Zho8TuMIbQA"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1392,7 +1392,7 @@ https://5mbasket-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZN3" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN 3" tvg-logo="",DAZN 3
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"TFxqs06MRE6mcUQMnJZYlA","k":"CdfobARZ3tqMwFtlJpzhgw"},{"kty":"oct","kid":"pOX1K3BSTs6fZh495lv87A","k":"RnR-ET0OBozP3_NQOOVPaA"},{"kty":"oct","kid":"LoOyIA9wS2-s_4modQpdjQ","k":"8GoAfwm8teeexsPgK4Lz7g"},{"kty":"oct","kid":"cuCMrFxgSjuwHZeexSxFLQ","k":"SQ4xZy_Y8RdZxm6Sea2y9A"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"pOX1K3BSTs6fZh495lv87A","k":"RnR-ET0OBozP3_NQOOVPaA"},{"kty":"oct","kid":"LoOyIA9wS2-s_4modQpdjQ","k":"8GoAfwm8teeexsPgK4Lz7g"},{"kty":"oct","kid":"cuCMrFxgSjuwHZeexSxFLQ","k":"SQ4xZy_Y8RdZxm6Sea2y9A"},{"kty":"oct","kid":"TFxqs06MRE6mcUQMnJZYlA","k":"CdfobARZ3tqMwFtlJpzhgw"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
@@ -1402,7 +1402,7 @@ https://dazn3-dash-movistarplus.emisiondof6.com/manifest.mpd
 #EXTINF:-1 tvg-id="DAZN4" group-logo="https://upload.wikimedia.org/wikipedia/commons/d/d9/Movistar%2B_Logo.png" group-title="Movistar+" tvg-name="DAZN 4" tvg-logo="",DAZN 4
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"4EmcYi9ZSQmnXzcj7scyIQ","k":"0n8QdZWSt3IMoRkhaE9WkQ"},{"kty":"oct","kid":"_pDqIVrpTU6kzR3LWzX9_g","k":"AoDB2PROnwV337myMKmPZA"},{"kty":"oct","kid":"p_Fz6cadS-OA4jKi9yZOrQ","k":"LD7PjQev8UFz0A3fmSvUpg"},{"kty":"oct","kid":"xZ9H-KpTQYSSrLfNzl0fPQ","k":"tv1mJ7wmFu9eb-t3-eERCA"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"xZ9H-KpTQYSSrLfNzl0fPQ","k":"tv1mJ7wmFu9eb-t3-eERCA"},{"kty":"oct","kid":"p_Fz6cadS-OA4jKi9yZOrQ","k":"LD7PjQev8UFz0A3fmSvUpg"},{"kty":"oct","kid":"_pDqIVrpTU6kzR3LWzX9_g","k":"AoDB2PROnwV337myMKmPZA"},{"kty":"oct","kid":"4EmcYi9ZSQmnXzcj7scyIQ","k":"0n8QdZWSt3IMoRkhaE9WkQ"}],"type":"temporary"}
 #KODIPROP:inputstream.adaptive.stream_headers=X-TCDN-token=eyJhbGciOiJFUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6ImI1OGNhNGM0NGFiOTQ0Y2FiY2U4N2FjNGJmZmI4MDNkIn0.eyJpYXQiOjE3OTg0MTM1NjMsInN1YiI6IktMakdvNUdCWWtqNndZR2xvUE82VEE9PSIsImlkcCI6Im1vdmlzdGFyKyIsImF1dGhfdGltZSI6MTc5ODQxMzU2MywibmJmIjoxNzk4NDEzNTYzLCJleHAiOjE3OTg0NTY3NjMsImlzcyI6Imh0dHBzOi8vc290ZXItcGYuc3ZlLnZpZGVvLnRlbGVmb25pY2FzZXJ2aWNlcy5jb20vc2VydmljZS90Y2RuaWRzZXJ2ZXIiLCJzY29wZSI6ImNkbiIsImF1ZCI6InRjZG4iLCJjbGllbnRfaWQiOiJtb3Zpc3RhcnBsdXMiLCJqdGkiOiI2QzYyMEMyMzc2MkJEODlEQjQ2MDU5REQ3MzNGQTE4NCIsInVpZCI6InJOSXd0SW91TDhKNWh6VU5ZaTUxK1JXb3NCbklMSmV1bDA4TUx2L2gyeTQ9IiwiYWNjIjoiQmpmcUwzekp1OXNVL0pPU2w5Vzlob29mdVBmU1ZCWHJ4U0FrTG1TNjBCcz0iLCJzIjoiMSIsImNocCI6dHJ1ZX0.kLWVcvLsSgS8EtmGxmTgJSKbDDc4AmOowrRPtF9cO8V133Q1f1tMNzoUjacPjnrCrxgtCtS7BM0RQL5AL7D-Fw
 #EXTVLCOPT:http-origin=https://ver.movistar.es
 #EXTVLCOPT:http-referer=https://ver.movistarplus.es/canales/
